@@ -1,0 +1,733 @@
+Unnamed: 0.1,Unnamed: 0,Text,Sentiment,Timestamp,User,Platform,Hashtags,Retweets,Likes,Country,Year,Month,Day,Hour
+0,0,enjoying a beautiful day at the park!,,2023-01-15 12:30:00,user123,twitter,#nature #park,15.0,30.0,usa,2023,1,15,12
+1,1,traffic was terrible this morning.,,2023-01-15 08:45:00,commuterx,twitter,#traffic #morning,5.0,10.0,canada,2023,1,15,8
+2,2,just finished an amazing workout! 💪,,2023-01-15 15:45:00,fitnessfan,instagram,#fitness #workout,20.0,40.0,usa,2023,1,15,15
+3,3,excited about the upcoming weekend getaway!,,2023-01-15 18:20:00,adventurex,facebook,#travel #adventure,8.0,15.0,uk,2023,1,15,18
+4,4,trying out a new recipe for dinner tonight.,,2023-01-15 19:55:00,chefcook,instagram,#cooking #food,12.0,25.0,australia,2023,1,15,19
+5,5,feeling grateful for the little things in life.,,2023-01-16 09:10:00,gratitudenow,twitter,#gratitude #positivevibes,25.0,50.0,india,2023,1,16,9
+6,6,rainy days call for cozy blankets and hot cocoa.,,2023-01-16 14:45:00,rainydays,facebook,#rainydays #cozy,10.0,20.0,canada,2023,1,16,14
+7,7,the new movie release is a must-watch!,,2023-01-16 19:30:00,moviebuff,instagram,#movienight #mustwatch,15.0,30.0,usa,2023,1,16,19
+8,8,political discussions heating up on the timeline.,,2023-01-17 08:00:00,debatetalk,twitter,#politics #debate,30.0,60.0,usa,2023,1,17,8
+9,9,missing summer vibes and beach days.,,2023-01-17 12:20:00,beachlover,facebook,#summer #beachdays,18.0,35.0,australia,2023,1,17,12
+10,10,just published a new blog post. check it out!,,2023-01-17 15:15:00,bloggerx,instagram,#blogging #newpost,22.0,45.0,usa,2023,1,17,15
+11,11,feeling a bit under the weather today.,,2023-01-18 10:30:00,wellnesscheck,twitter,#sickday #health,7.0,15.0,canada,2023,1,18,10
+12,12,exploring the city's hidden gems.,,2023-01-18 14:50:00,urbanexplorer,facebook,#cityexplore #hiddengems,12.0,25.0,uk,2023,1,18,14
+13,13,"new year, new fitness goals! 💪",,2023-01-18 18:00:00,fitjourney,instagram,#newyear #fitnessgoals,28.0,55.0,usa,2023,1,18,18
+14,14,technology is changing the way we live.,,2023-01-19 09:45:00,techenthusiast,twitter,#tech #innovation,15.0,30.0,india,2023,1,19,9
+15,15,reflecting on the past and looking ahead.,,2023-01-19 13:20:00,reflections,facebook,#reflection #future,20.0,40.0,usa,2023,1,19,13
+16,16,just adopted a cute furry friend! 🐾,,2023-01-19 17:10:00,petadopter,instagram,#petadoption #furryfriend,15.0,30.0,canada,2023,1,19,17
+17,17,late-night gaming session with friends.,,2023-01-20 00:05:00,gamerx,twitter,#gaming #latenight,18.0,35.0,uk,2023,1,20,0
+18,18,attending a virtual conference on ai.,,2023-01-20 11:30:00,techconference,facebook,#ai #techconference,25.0,50.0,usa,2023,1,20,11
+19,19,winter blues got me feeling low.,,2023-01-20 15:15:00,winterblues,instagram,#winterblues #mood,8.0,15.0,usa,2023,1,20,15
+20,20,sipping coffee and enjoying a good book.,,2023-01-21 08:40:00,bookworm,twitter,#reading #coffeetime,22.0,45.0,india,2023,1,21,8
+21,21,exploring the world of virtual reality.,,2023-01-21 13:20:00,vrexplorer,facebook,#vr #virtualreality,15.0,30.0,usa,2023,1,21,13
+22,22,productive day ticking off my to-do list.,,2023-01-21 16:45:00,productivitypro,instagram,#productivity #workfromhome,30.0,60.0,usa,2023,1,21,16
+23,23,just finished a challenging workout routine.,,2023-01-22 09:15:00,fitnesswarrior,twitter,#fitness #challengeaccepted,20.0,40.0,uk,2023,1,22,9
+24,24,celebrating a milestone at work! 🎉,,2023-01-22 14:30:00,careermilestone,facebook,#career #milestone,12.0,25.0,canada,2023,1,22,14
+25,25,sunday brunch with friends.,,2023-01-22 12:00:00,brunchbuddy,instagram,#brunch #friends,15.0,30.0,uk,2023,1,22,12
+27,28,learning a new language for personal growth.,,2023-01-23 16:20:00,languagelearner,facebook,#languagelearning #personalgrowth,25.0,50.0,india,2023,1,23,16
+28,29,quiet evening with a good book.,,2023-01-23 19:45:00,booklover,instagram,#reading #quiettime,15.0,30.0,australia,2023,1,23,19
+29,30,reflecting on the importance of mental health.,,2023-01-24 11:30:00,mentalhealthmatters,twitter,#mentalhealth #selfcare,22.0,45.0,usa,2023,1,24,11
+30,31,new painting in progress! 🎨,,2023-01-24 15:00:00,artistinaction,facebook,#art #paintinginprogress,12.0,25.0,canada,2023,1,24,15
+31,32,weekend road trip to explore scenic views.,,2023-01-24 17:30:00,roadtripper,instagram,#roadtrip #scenicviews,18.0,35.0,uk,2023,1,24,17
+32,33,enjoying a cup of tea and watching the sunset.,,2023-01-25 18:00:00,sunsetwatcher,twitter,#teatime #sunset,15.0,30.0,india,2023,1,25,18
+33,34,coding a new project with enthusiasm.,,2023-01-25 13:15:00,codeenthusiast,facebook,#coding #enthusiasm,30.0,60.0,usa,2023,1,25,13
+34,35,feeling inspired after attending a workshop.,,2023-01-26 09:45:00,workshopattendee,instagram,#inspiration #workshop,25.0,50.0,usa,2023,1,26,9
+35,36,winter sports day at the local park.,,2023-01-26 14:20:00,wintersports,twitter,#wintersports #fun,15.0,30.0,canada,2023,1,26,14
+36,37,quality time with family this weekend.,,2023-01-26 17:40:00,familytime,facebook,#familytime #weekend,22.0,45.0,uk,2023,1,26,17
+37,38,attending a live music concert tonight.,,2023-01-27 20:00:00,musiclover,instagram,#music #concertnight,18.0,35.0,usa,2023,1,27,20
+38,39,practicing mindfulness with meditation.,,2023-01-27 12:30:00,mindfulmoments,twitter,#mindfulness #meditation,15.0,30.0,india,2023,1,27,12
+39,40,trying out a new dessert recipe.,,2023-01-27 16:10:00,dessertexplorer,facebook,#dessert #cooking,12.0,25.0,canada,2023,1,27,16
+40,41,excited about the upcoming gaming tournament.,,2023-01-28 09:00:00,gamingenthusiast,instagram,#gaming #tournament,30.0,60.0,usa,2023,1,28,9
+41,42,planning a garden makeover for spring.,,2023-01-28 14:45:00,gardenplanner,twitter,#gardening #spring,25.0,50.0,usa,2023,1,28,14
+42,43,celebrating a friend's birthday tonight! 🎂,,2023-01-28 19:30:00,birthdaybash,facebook,#birthday #celebration,15.0,30.0,uk,2023,1,28,19
+43,44,feeling accomplished after a productive day.,,2023-01-29 17:00:00,productivitywin,instagram,#accomplished #success,22.0,45.0,india,2023,1,29,17
+44,45,a cozy evening with a good movie.,,2023-01-29 20:20:00,movienight,twitter,#cozynight #movietime,18.0,35.0,canada,2023,1,29,20
+45,46,exploring local art galleries this weekend.,,2023-01-30 11:30:00,artexplorer,facebook,#art #galleryexplore,15.0,30.0,usa,2023,1,30,11
+46,47,new book release from my favorite author!,,2023-01-30 15:45:00,bookwormx,instagram,#bookrelease #favoriteauthor,12.0,25.0,uk,2023,1,30,15
+47,48,attending a virtual reality meetup.,,2023-01-30 18:30:00,vrmeetup,twitter,#vrmeetup #virtualreality,28.0,55.0,india,2023,1,30,18
+48,49,reflecting on the beauty of nature.,,2023-01-31 10:45:00,naturelover,facebook,#nature #reflection,15.0,30.0,australia,2023,1,31,10
+49,50,cooking a special dinner for loved ones.,,2023-01-31 19:00:00,chefathome,instagram,#cooking #specialdinner,20.0,40.0,usa,2023,1,31,19
+50,51,feeling optimistic about the week ahead.,,2023-01-31 16:20:00,optimisticmindset,twitter,#optimism #newweek,15.0,30.0,canada,2023,1,31,16
+51,52,starting a new fitness challenge tomorrow! 💪,,2023-02-01 08:00:00,fitnesschallenge,facebook,#fitnesschallenge #newbeginnings,22.0,45.0,uk,2023,2,1,8
+52,53,sunday bike ride through scenic trails.,,2023-02-01 13:30:00,bikeexplorer,instagram,#bikeride #scenictrails,18.0,35.0,usa,2023,2,1,13
+53,55,can't believe the injustice happening in our society.,,2023-02-11 09:30:00,socialjustice,twitter,#injustice #angry,20.0,40.0,canada,2023,2,11,9
+54,56,feeling a sense of fear after watching a thriller movie.,,2023-02-11 21:15:00,thrillerfan,instagram,#fear #thrillermovie,15.0,30.0,usa,2023,2,11,21
+55,57,heartbroken after hearing the news about a natural disaster.,,2023-02-12 14:45:00,empathyfirst,facebook,#sadness #naturaldisaster,25.0,50.0,india,2023,2,12,14
+56,58,the state of the world's environment is just disgusting.,,2023-02-12 18:20:00,ecoawareness,twitter,#disgust #environment,18.0,35.0,uk,2023,2,12,18
+57,59,pure happiness: celebrating a loved one's achievement!,,2023-02-13 10:00:00,proudfriend,instagram,#happiness #celebration,30.0,60.0,usa,2023,2,13,10
+58,60,laughter is the best medicine—enjoying a comedy show.,,2023-02-13 19:30:00,comedyfan,facebook,#joy #comedyshow,22.0,45.0,canada,2023,2,13,19
+59,61,sharing love and positive vibes with everyone! ❤️,,2023-02-14 08:30:00,lovespreader,twitter,#love #spreadlove,15.0,30.0,australia,2023,2,14,8
+60,62,an amusing incident brightened up my day!,,2023-02-14 14:20:00,amusedsoul,instagram,#amusement #funtimes,18.0,35.0,uk,2023,2,14,14
+61,63,enjoying a quiet evening with a book and some tea.,,2023-02-14 19:45:00,bookloveragain,facebook,#enjoyment #booktime,25.0,50.0,canada,2023,2,14,19
+62,64,admiring the beauty of nature during a peaceful hike.,,2023-02-15 11:30:00,natureadmirer,twitter,#admiration #nature,20.0,40.0,usa,2023,2,15,11
+63,65,sending affectionate vibes to all my followers!,,2023-02-15 16:00:00,affectionsender,instagram,#affection #positivevibes,15.0,30.0,usa,2023,2,15,16
+64,66,experiencing awe at the breathtaking sunset.,,2023-02-15 20:30:00,awestruck,facebook,#awe #breathtaking,22.0,45.0,australia,2023,2,15,20
+65,67,disappointed with the service at a local restaurant.,,2023-02-16 09:00:00,foodiegonewrong,twitter,#disappointed #badservice,18.0,35.0,india,2023,2,16,9
+66,68,a surprise gift from a friend made my day!,,2023-02-16 14:45:00,happysurprise,instagram,#surprise #gift,25.0,50.0,usa,2023,2,16,14
+67,69,finding acceptance in the midst of life's challenges.,,2023-02-16 18:20:00,acceptanceseeker,facebook,#acceptance #challenges,15.0,30.0,canada,2023,2,16,18
+68,70,overflowing with adoration for my adorable pet! 🐾,,2023-02-17 10:45:00,petadorer,twitter,#adoration #petlove,22.0,45.0,uk,2023,2,17,10
+69,71,anticipating a thrilling adventure in the coming weeks.,,2023-02-17 07:30:00,adventureawaits,instagram,#anticipation #adventure,20.0,40.0,usa,2023,2,17,7
+70,72,a bitter experience turned into a valuable lesson.,,2023-02-17 15:00:00,learnfrombitter,facebook,#bitterlesson #growth,18.0,35.0,usa,2023,2,17,15
+71,73,finding calmness in the midst of a busy day.,,2023-02-18 09:30:00,zenmaster,twitter,#calmness #peacefulmind,15.0,30.0,india,2023,2,18,9
+72,74,confusion clouds my mind as i navigate through decisions.,,2023-02-18 14:20:00,confusedmind,instagram,#confusion #decisionmaking,25.0,50.0,uk,2023,2,18,14
+73,75,excitement building up for the upcoming vacation!,,2023-02-18 18:45:00,vacationdreamer,facebook,#excitement #travelplans,22.0,45.0,canada,2023,2,18,18
+74,76,kindness witnessed today restored my faith in humanity.,,2023-02-19 11:30:00,kindnessprevails,twitter,#kindness #humanity,20.0,40.0,usa,2023,2,19,11
+75,77,pride in achieving a personal milestone.,,2023-02-19 16:00:00,personalachiever,instagram,#pride #milestone,30.0,60.0,australia,2023,2,19,16
+76,78,a moment of shame for not standing up against injustice.,,2023-02-19 19:45:00,reflectiveself,facebook,#shame #injustice,15.0,30.0,india,2023,2,19,19
+77,79,fuming with anger after a heated argument.,,2023-02-20 09:30:00,angrydebater,twitter,#anger #argument,20.0,40.0,canada,2023,2,20,9
+78,80,the fear of the unknown is keeping me up at night.,,2023-02-20 21:15:00,fearfuldreamer,instagram,#fear #unknown,15.0,30.0,usa,2023,2,20,21
+79,81,heartfelt sadness after bidding farewell to a dear friend.,,2023-02-21 14:45:00,farewellheart,facebook,#sadness #farewell,25.0,50.0,india,2023,2,21,14
+80,82,the state of corruption in our society is utterly disgusting.,,2023-02-21 18:20:00,anticorruption,twitter,#disgust #corruption,18.0,35.0,uk,2023,2,21,18
+81,83,overflowing happiness: welcoming a new family member!,,2023-02-22 10:00:00,newparentjoy,instagram,#happiness #newfamilymember,30.0,60.0,uk,2023,2,22,10
+82,84,laughter is the key to joy—attending a stand-up comedy show.,,2023-02-22 19:30:00,standupfan,facebook,#joy #standupcomedy,22.0,45.0,canada,2023,2,22,19
+83,85,sending love to all my followers on this beautiful day! ❤️,,2023-02-23 08:30:00,lovesender,twitter,#love #spreadlove,15.0,30.0,australia,2023,2,23,8
+84,86,amused by the antics of my pet—it's pure amusement!,,2023-02-23 14:20:00,petamuser,instagram,#amusement #petantics,18.0,35.0,uk,2023,2,23,14
+85,87,enjoying every moment of this trip—pure enjoyment!,,2023-02-23 19:45:00,travelexplorer,facebook,#enjoyment #travel,25.0,50.0,usa,2023,2,23,19
+86,88,admiring the dedication of volunteers at a local charity.,,2023-02-24 11:30:00,charityadmirer,twitter,#admiration #volunteers,20.0,40.0,usa,2023,2,24,11
+87,89,sending affectionate vibes to friends and family.,,2023-02-24 16:00:00,familylover,instagram,#affection #familylove,15.0,30.0,usa,2023,2,24,16
+88,90,awe-struck by the beauty of the night sky.,,2023-02-24 20:30:00,stargazer,facebook,#awe #starrynight,22.0,45.0,australia,2023,2,24,20
+89,91,disappointed with the lack of progress in a personal project.,,2023-02-25 09:00:00,projectstruggle,twitter,#disappointed #project,18.0,35.0,india,2023,2,25,9
+90,92,a surprise visit from an old friend brought tears of joy.,,2023-02-25 14:45:00,joyfulreunion,instagram,#surprise #oldfriends,25.0,50.0,usa,2023,2,25,14
+91,93,embracing acceptance of life's ups and downs.,,2023-02-25 18:20:00,lifeacceptance,facebook,#acceptance #lifejourney,15.0,30.0,canada,2023,2,25,18
+92,94,overflowing adoration for a cute rescue puppy! 🐶,,2023-02-26 10:45:00,puppyadmirer,twitter,#adoration #puppylove,22.0,45.0,uk,2023,2,26,10
+93,95,anticipating the release of a much-awaited movie.,,2023-02-26 07:30:00,moviebuff2,instagram,#anticipation #movierelease,20.0,40.0,australia,2023,2,26,7
+94,96,bitter experience at the customer service department.,,2023-02-26 15:00:00,customerwoes,facebook,#bitterexperience #customerservice,18.0,35.0,usa,2023,2,26,15
+95,97,finding calmness amidst the chaos of daily life.,,2023-02-27 09:30:00,calmsoul,twitter,#calmness #innerpeace,15.0,30.0,india,2023,2,27,9
+96,98,confusion reigns as i try to make sense of recent events.,,2023-02-27 14:20:00,confusedmind2,instagram,#confusion #makingsense,25.0,50.0,uk,2023,2,27,14
+97,99,excitement building up for a surprise birthday party.,,2023-02-27 18:45:00,birthdayexcite,facebook,#excitement #surpriseparty,22.0,45.0,canada,2023,2,27,18
+98,100,witnessed an act of kindness that made my day.,,2023-02-28 11:30:00,kindnessobserver,twitter,#kindness #actsofkindness,20.0,40.0,usa,2023,2,28,11
+99,101,pride in completing a challenging fitness challenge.,,2023-02-28 16:00:00,fitachiever,instagram,#pride #fitnesschallengecompleted,30.0,60.0,uk,2023,2,28,16
+100,102,a moment of shame for not speaking up against injustice.,,2023-02-28 19:45:00,reflectiveself2,facebook,#shame #injustice,15.0,30.0,india,2023,2,28,19
+101,103,reflecting on the beauty of diversity in our world.,,2023-03-01 10:45:00,diversitylover,twitter,#acceptance #diversity,22.0,45.0,australia,2023,3,1,10
+102,104,excitement for a quiet evening with a good book.,,2023-03-01 13:30:00,bookwormjoy,instagram,#excitement #booktime,18.0,35.0,usa,2023,3,1,13
+103,105,feeling bitter about the unfairness in the workplace.,,2023-03-01 17:45:00,workplacewoes,twitter,#bitter #unfairness,15.0,30.0,canada,2023,3,1,17
+104,106,calmness prevails as i practice mindfulness.,,2023-03-02 18:00:00,mindfulme,facebook,#calmness #mindfulness,15.0,30.0,uk,2023,3,2,18
+105,107,confusion surrounds me as i navigate through life's choices.,,2023-03-02 13:15:00,confusedmind3,instagram,#confusion #lifechoices,30.0,60.0,usa,2023,3,2,13
+106,108,excitement for a weekend road trip to explore new places.,,2023-03-02 16:45:00,roadtripper2,twitter,#excitement #weekendadventure,25.0,50.0,india,2023,3,2,16
+107,109,kindness witnessed today restores my faith in humanity.,,2023-03-03 11:30:00,kindnessprevails2,facebook,#kindness #humanityrestored,22.0,45.0,usa,2023,3,3,11
+108,110,pride in accomplishing personal and professional goals.,,2023-03-03 14:30:00,goalachiever,instagram,#pride #accomplishments,12.0,25.0,canada,2023,3,3,14
+109,111,shame for not being true to my values in a difficult situation.,,2023-03-03 12:00:00,reflectiveself3,twitter,#shame #integrity,15.0,30.0,uk,2023,3,3,12
+110,112,"revisiting old memories, feeling a sense of elation.",,2010-05-15 15:30:00,nostalgiafan,twitter,#elation #memories,20.0,40.0,canada,2010,5,15,15
+111,113,the victory of our team brought euphoria to the city.,,2021-08-10 21:15:00,sportsfanatic,instagram,#euphoria #victory,15.0,30.0,usa,2021,8,10,21
+112,114,"embracing the beauty of nature, a moment of contentment.",,2011-06-20 14:45:00,naturelover2,facebook,#contentment #nature,25.0,50.0,india,2011,6,20,14
+113,115,"meditating by the serene lake, finding inner peace.",,2022-02-12 18:20:00,zenmaster2,twitter,#serenity #meditation,18.0,35.0,uk,2022,2,12,18
+114,116,overflowing with gratitude for life's blessings.,,2012-11-25 10:00:00,thankfulheart,instagram,#gratitude #blessed,30.0,60.0,australia,2012,11,25,10
+115,117,"hopeful for a brighter tomorrow, despite challenges.",,2013-04-05 19:30:00,optimisticsoul,facebook,#hope #optimism,22.0,45.0,usa,2013,4,5,19
+116,118,empowered to make a difference in my community.,,2014-09-14 08:30:00,communityleader,twitter,#empowerment #community,15.0,30.0,uk,2014,9,14,8
+117,119,compassion in action: supporting a local charity event.,,2015-07-18 14:20:00,charitysupporter,instagram,#compassion #charityevent,18.0,35.0,canada,2015,7,18,14
+118,120,"a moment of tenderness, connecting with loved ones.",,2016-02-23 19:45:00,lovingheart,facebook,#tenderness #familytime,25.0,50.0,uk,2016,2,23,19
+119,121,arousal of excitement as i await a special announcement.,,2017-10-30 11:30:00,excitementfan,twitter,#arousal #excitement,20.0,40.0,australia,2017,10,30,11
+120,122,enthusiastically diving into a new project.,,2018-06-15 16:00:00,projectenthusiast,instagram,#enthusiasm #newproject,15.0,30.0,usa,2018,6,15,16
+121,123,feeling a sense of fulfillment after reaching a milestone.,,2019-03-28 18:20:00,milestoneachiever,facebook,#fulfillment #milestone,22.0,45.0,india,2019,3,28,18
+122,124,reverence for the beauty of a historic landmark.,,2019-11-11 15:00:00,historylover,twitter,#reverence #history,18.0,35.0,uk,2019,11,11,15
+123,125,elation after a surprise reunion with old friends.,,2020-04-02 09:30:00,joyfulreunion2,instagram,#elation #oldfriends,25.0,50.0,canada,2020,4,2,9
+124,126,the euphoria of a live music concert under the stars.,,2021-06-19 14:45:00,musicenthusiast,facebook,#euphoria #livemusic,15.0,30.0,usa,2021,6,19,14
+125,127,contentment in the simplicity of a quiet sunday.,,2010-08-15 10:00:00,simplejoys,twitter,#contentment #sundaymood,30.0,60.0,australia,2010,8,15,10
+126,128,serenity found in the pages of a favorite book.,,2011-09-22 19:30:00,booklover3,instagram,#serenity #booktime,22.0,45.0,uk,2011,9,22,19
+127,129,gratitude for the support received during tough times.,,2012-03-10 08:30:00,supportivefriend,facebook,#gratitude #supportive,15.0,30.0,india,2012,3,10,8
+128,130,hopeful about the possibilities of a new journey.,,2013-12-05 16:00:00,journeyoptimist,twitter,#hope #newbeginnings,18.0,35.0,canada,2013,12,5,16
+129,131,empowerment through learning and personal growth.,,2014-07-20 11:30:00,growthseeker,instagram,#empowerment #personalgrowth,25.0,50.0,usa,2014,7,20,11
+130,132,compassion towards those in need during the holidays.,,2015-12-22 14:20:00,holidayhelper,facebook,#compassion #holidaysupport,18.0,35.0,usa,2015,12,22,14
+131,133,tenderness in the warmth of a cozy winter evening.,,2016-02-10 19:45:00,winterwarmth,twitter,#tenderness #cozyevening,25.0,50.0,uk,2016,2,10,19
+132,134,arousal of excitement for an upcoming adventure.,,2017-04-30 11:30:00,adventureawaits,instagram,#arousal #adventuretime,20.0,40.0,australia,2017,4,30,11
+133,135,enthusiasm for a creative project in the making.,,2018-09-15 16:00:00,creativespirit,facebook,#enthusiasm #creativity,15.0,30.0,canada,2018,9,15,16
+134,136,fulfillment in completing a challenging workout routine.,,2019-06-28 18:20:00,fitnessachiever,twitter,#fulfillment #fitnessgoals,22.0,45.0,india,2019,6,28,18
+135,137,reverence for the artistry displayed in a museum.,,2020-11-11 15:00:00,artappreciator,instagram,#reverence #artappreciation,18.0,35.0,uk,2020,11,11,15
+136,138,elation after achieving a personal goal.,,2021-03-02 09:30:00,goalachiever2,facebook,#elation #personalachievement,25.0,50.0,usa,2021,3,2,9
+137,139,elation over discovering a hidden gem in the city.,,2012-02-18 14:30:00,urbanexplorer2,twitter,#elation #hiddengem,20.0,40.0,usa,2012,2,18,14
+138,140,the euphoria of a surprise birthday celebration.,,2018-11-05 21:45:00,birthdayjoy,instagram,#euphoria #birthdaysurprise,15.0,30.0,uk,2018,11,5,21
+139,141,contentment in the simplicity of a home-cooked meal.,,2015-09-12 13:20:00,homechef,facebook,#contentment #homecooking,25.0,50.0,india,2015,9,12,13
+140,142,serenity found in the melody of a peaceful piano.,,2016-07-30 18:10:00,musiclover4,twitter,#serenity #peacefulmelody,18.0,35.0,canada,2016,7,30,18
+141,143,gratitude for the supportive community around me.,,2013-04-20 10:30:00,communitylove,instagram,#gratitude #communitysupport,30.0,60.0,usa,2013,4,20,10
+142,144,hopeful about the prospects of a new business venture.,,2017-12-08 19:15:00,entrepreneurhope,facebook,#hope #businessventure,22.0,45.0,canada,2017,12,8,19
+143,145,empowerment through mentoring and guiding others.,,2014-06-03 08:20:00,mentorempower,twitter,#empowerment #mentorship,15.0,30.0,uk,2014,6,3,8
+144,146,compassion shown through acts of kindness in the community.,,2019-01-15 14:50:00,kindnessinaction,instagram,#compassion #communitykindness,18.0,35.0,australia,2019,1,15,14
+145,147,tenderness in a heartfelt message to a loved one.,,2016-12-25 19:30:00,loveexpress,facebook,#tenderness #lovenote,25.0,50.0,uk,2016,12,25,19
+146,148,arousal of excitement before a much-awaited trip.,,2018-03-10 09:45:00,travelexcitement,twitter,#arousal #traveladventure,20.0,40.0,india,2018,3,10,9
+147,149,enthusiasm for a new artistic project in the works.,,2020-09-17 16:30:00,artisticspirit,instagram,#enthusiasm #artisticproject,15.0,30.0,usa,2020,9,17,16
+148,150,feeling a sense of fulfillment after helping others.,,2011-08-28 18:45:00,helperheart,facebook,#fulfillment #helpingothers,22.0,45.0,canada,2011,8,28,18
+149,151,reverence for the historical significance of a landmark.,,2017-11-01 15:30:00,historybuff,twitter,#reverence #historicalsite,18.0,35.0,australia,2017,11,1,15
+150,152,elation after achieving a fitness milestone.,,2019-06-15 10:00:00,fitnessachiever2,instagram,#elation #fitnessmilestone,25.0,50.0,uk,2019,6,15,10
+151,153,the euphoria of a successful product launch.,,2022-04-03 11:45:00,productlaunchjoy,facebook,#euphoria #productlaunchsuccess,15.0,30.0,usa,2022,4,3,11
+152,154,contentment in the embrace of a loved one.,,2010-11-12 20:20:00,lovingembrace,twitter,#contentment #love,30.0,60.0,india,2010,11,12,20
+153,155,serenity found in the beauty of a sunset by the sea.,,2011-07-22 18:30:00,sunsetwatcher2,instagram,#serenity #sunsetviews,22.0,45.0,canada,2011,7,22,18
+154,156,gratitude for the small joys that each day brings.,,2012-03-30 11:20:00,joyfulheart2,facebook,#gratitude #smalljoys,15.0,30.0,australia,2012,3,30,11
+155,157,hopeful about the potential for personal growth.,,2013-10-05 16:40:00,growthoptimist,twitter,#hope #personaldevelopment,18.0,35.0,uk,2013,10,5,16
+156,158,empowerment through learning a new skill.,,2014-07-10 13:15:00,skillempower,instagram,#empowerment #skillbuilding,25.0,50.0,india,2014,7,10,13
+157,159,compassion in volunteering for a local charity.,,2015-12-18 14:20:00,charityvolunteer,facebook,#compassion #volunteerwork,18.0,35.0,usa,2015,12,18,14
+158,160,tenderness in a quiet moment shared with a pet.,,2016-02-10 19:45:00,petlove,twitter,#tenderness #petlove,25.0,50.0,canada,2016,2,10,19
+159,161,arousal of excitement for an upcoming festival.,,2017-09-25 11:30:00,festivalfan,instagram,#arousal #festivalexcitement,20.0,40.0,uk,2017,9,25,11
+160,162,enthusiasm for a diy home improvement project.,,2018-04-15 16:00:00,diyenthusiast,facebook,#enthusiasm #homeimprovement,15.0,30.0,australia,2018,4,15,16
+161,163,fulfillment in completing a challenging puzzle.,,2019-11-28 18:20:00,puzzlemaster,twitter,#fulfillment #puzzlechallenge,22.0,45.0,india,2019,11,28,18
+162,164,reverence for the wonders of nature on a hiking trail.,,2020-05-11 15:00:00,natureadmirer,instagram,#reverence #natureexploration,18.0,35.0,usa,2020,5,11,15
+163,165,elation after a surprise reunion with a childhood friend.,,2021-02-05 09:30:00,childhoodjoy,facebook,#elation #friendshipreunion,25.0,50.0,canada,2021,2,5,9
+164,166,suffering from despair after another setback.,,2021-03-10 08:30:00,strugglingsoul,twitter,#despair #struggle,5.0,10.0,usa,2021,3,10,8
+165,167,"overwhelmed by grief, missing a loved one dearly.",,2022-07-05 15:45:00,mourningheart,instagram,#grief #loss,8.0,15.0,canada,2022,7,5,15
+166,168,loneliness creeps in as the night grows colder.,,2019-11-18 21:20:00,solitarysoul,facebook,#loneliness #isolation,10.0,20.0,uk,2019,11,18,21
+167,169,jealousy consumes me as i witness others' success.,,2020-08-12 11:30:00,enviousobserver,twitter,#jealousy #envy,12.0,25.0,india,2020,8,12,11
+168,170,resentment building up over past betrayals.,,2018-05-22 14:45:00,bitterheart,instagram,#resentment #bitterness,7.0,15.0,australia,2018,5,22,14
+169,171,frustration mounts as obstacles block my path.,,2017-01-30 16:10:00,blockedgoals,facebook,#frustration #obstacles,10.0,20.0,usa,2017,1,30,16
+170,172,"boredom sets in, the day feels endlessly dull.",,2016-09-28 19:45:00,boredmind,twitter,#boredom #lackofinterest,8.0,15.0,canada,2016,9,28,19
+171,173,"anxiety grips my heart, worry clouds my thoughts.",,2019-04-15 09:00:00,worriedmind,instagram,#anxiety #worry,12.0,25.0,uk,2019,4,15,9
+172,174,intimidation by the unknown future ahead.,,2021-12-03 18:30:00,fearfulsoul,facebook,#intimidation #fear,15.0,30.0,india,2021,12,3,18
+173,175,helplessness sinks in as challenges pile up.,,2020-06-20 14:20:00,overwhelmedheart,twitter,#helplessness #overwhelmed,8.0,15.0,australia,2020,6,20,14
+174,176,envy eats away at me as i see others' prosperity.,,2018-11-07 11:30:00,covetousmind,instagram,#envy #desire,10.0,20.0,canada,2018,11,7,11
+175,177,regret over missed opportunities haunts my thoughts.,,2017-08-25 16:00:00,remorsefulsoul,facebook,#regret #missedchances,12.0,25.0,uk,2017,8,25,16
+176,178,disgust at the sight of injustice and cruelty.,,2019-02-11 09:45:00,disgustedheart,twitter,#disgust #injustice,7.0,15.0,india,2019,2,11,9
+177,179,"drowning in despair, hope slipping through my fingers.",,2016-04-02 20:20:00,hopelessheart,instagram,#despair #hopeless,10.0,20.0,usa,2016,4,2,20
+178,180,"grief weighs heavy, tears a constant companion.",,2015-10-18 15:30:00,tearfulsoul,facebook,#grief #tears,12.0,25.0,canada,2015,10,18,15
+179,181,"loneliness in a crowded room, a silent cry for connection.",,2019-07-12 18:10:00,isolatedmind,twitter,#loneliness #seekingconnection,15.0,30.0,uk,2019,7,12,18
+180,182,"jealousy gnaws at my confidence, a toxic emotion.",,2018-06-03 16:30:00,selfdoubt,instagram,#jealousy #insecurity,8.0,15.0,india,2018,6,3,16
+181,183,"resentment festers, poisoning relationships.",,2022-01-15 12:00:00,brokentrust,facebook,#resentment #brokentrust,10.0,20.0,australia,2022,1,15,12
+182,184,"frustration boils over, a volcanic eruption of emotions.",,2017-04-10 14:45:00,explosivemind,twitter,#frustration #emotionaloutburst,12.0,25.0,usa,2017,4,10,14
+183,185,"boredom settles like dust, life feels mundane.",,2016-11-28 19:00:00,mundaneheart,instagram,#boredom #monotony,7.0,15.0,canada,2016,11,28,19
+184,186,"anxiety grips my chest, a relentless grip on my thoughts.",,2018-09-05 09:30:00,restlessmind,facebook,#anxiety #restlessness,10.0,20.0,uk,2018,9,5,9
+185,187,"intimidation by the challenges ahead, fear takes hold.",,2021-10-22 18:30:00,fearfuljourney,twitter,#intimidation #facingfear,15.0,30.0,india,2021,10,22,18
+186,188,"helplessness engulfs me, drowning in a sea of problems.",,2019-05-08 14:20:00,overwhelmedsoul,instagram,#helplessness #struggling,8.0,15.0,australia,2019,5,8,14
+187,189,"envy poisons my thoughts, coveting others' success.",,2017-03-20 11:30:00,greeneyedmonster,facebook,#envy #success,10.0,20.0,canada,2017,3,20,11
+188,190,regret for decisions that led to a painful present.,,2018-12-15 16:00:00,regretfulmind,twitter,#regret #pastchoices,12.0,25.0,usa,2018,12,15,16
+189,191,disgust at the corruption that stains society.,,2016-07-01 09:45:00,corruptedheart,instagram,#disgust #corruption,7.0,15.0,uk,2016,7,1,9
+190,192,"sinking in despair, each day darker than the last.",,2020-08-20 20:20:00,drowningsoul,facebook,#despair #darkdays,10.0,20.0,india,2020,8,20,20
+191,193,"grief overwhelms, a storm of emotions within.",,2021-02-25 15:30:00,stormyheart,twitter,#grief #emotionalstorm,12.0,25.0,canada,2021,2,25,15
+192,194,"loneliness echoes in empty spaces, yearning for connection.",,2019-09-12 18:10:00,echoingsoul,instagram,#loneliness #yearningforconnection,15.0,30.0,australia,2019,9,12,18
+193,195,"jealousy poisons my thoughts, resentment brewing within.",,2018-08-05 16:30:00,poisonedmind,facebook,#jealousy #resentment,8.0,15.0,usa,2018,8,5,16
+194,196,"resentment festers, a wound that refuses to heal.",,2017-01-12 12:00:00,unforgivingsoul,twitter,#resentment #unforgiving,10.0,20.0,india,2017,1,12,12
+195,197,"frustration escalates, a thunderstorm of emotions.",,2022-04-05 14:45:00,thunderingmind,instagram,#frustration #emotionaloutburst,12.0,25.0,uk,2022,4,5,14
+196,198,"boredom lingers, a stagnant pool of indifference.",,2021-10-02 19:00:00,stagnantheart,facebook,#boredom #stagnation,7.0,15.0,canada,2021,10,2,19
+197,199,"embarking on a journey of discovery, fueled by curiosity and a thirst for knowledge.",,2023-04-15 10:15:00,inquisitivemind,twitter,#curiosity #learning,15.0,30.0,usa,2023,4,15,10
+198,200,"lost in the vast sea of information, an indifferent wave in the digital ocean.",,2022-11-28 17:30:00,apatheticobserver,instagram,#indifference #digitaloverload,7.0,15.0,canada,2022,11,28,17
+199,201,"the complex puzzle of life leaves me in a state of perpetual confusion, seeking answers in the chaos.",,2020-04-02 09:45:00,seekingclarity,facebook,#confusion #lifepuzzle,10.0,20.0,uk,2020,4,2,9
+200,202,"a numbness settles over me, a shield against the overwhelming emotions life throws my way.",,2021-08-10 14:00:00,emotionallydistant,twitter,#numbness #emotionalshield,8.0,15.0,india,2021,8,10,14
+201,203,"gazing at the sunset, a melancholic longing for moments that slip through the fingers of time.",,2019-06-18 20:45:00,sunsetdreamer,instagram,#melancholy #sunsetmoments,12.0,25.0,australia,2019,6,18,20
+202,204,"revisiting old photographs, caught in the embrace of nostalgia's bittersweet symphony.",,2018-02-05 15:15:00,memorylanetraveler,facebook,#nostalgia #memorylane,10.0,20.0,usa,2018,2,5,15
+203,205,"torn between conflicting emotions, an ambivalence that paints my decisions in shades of uncertainty.",,2022-05-30 11:30:00,mixedfeelings,twitter,#ambivalence #uncertainchoices,12.0,25.0,canada,2022,5,30,11
+204,206,"embracing the ebb and flow of life, finding acceptance in the dance of existence.",,2023-01-10 16:20:00,zenlifestyle,instagram,#acceptance #lifejourney,15.0,30.0,uk,2023,1,10,16
+205,207,"facing challenges head-on, a determination that fuels the fire within to achieve the impossible.",,2020-09-18 13:45:00,resilientspirit,facebook,#determination #achievetheimpossible,10.0,20.0,india,2020,9,18,13
+206,208,"serenity found in the stillness of nature, a tranquil retreat from the chaos of the modern world.",,2021-07-03 19:00:00,naturesoul,twitter,#serenity #natureretreat,12.0,25.0,australia,2021,7,3,19
+207,209,"curiosity leading me down the rabbit hole of knowledge, a perpetual student in life's classroom.",,2022-10-08 08:15:00,eternallearner,instagram,#curiosity #knowledgequest,20.0,40.0,usa,2022,10,8,8
+208,210,"floating through the day with an air of indifference, detached from the mundane happenings around.",,2023-03-22 16:30:00,aloofobserver,facebook,#indifference #floatingthroughlife,10.0,20.0,canada,2023,3,22,16
+209,211,"entangled in the web of thoughts, confusion reigning as i navigate the labyrinth of ideas.",,2021-05-15 11:45:00,thoughtexplorer,twitter,#confusion #thoughtlabyrinth,15.0,30.0,uk,2021,5,15,11
+210,212,"numb to the chaos, emotions locked away, a stoic facade concealing the inner turmoil.",,2019-12-28 14:30:00,stoicsoul,instagram,#numbness #stoicfacade,8.0,15.0,australia,2019,12,28,14
+211,213,"melancholy whispers in the breeze, a silent conversation with the echoes of forgotten dreams.",,2020-03-01 19:00:00,dreamerinsilence,facebook,#melancholy #whispersinthebreeze,12.0,25.0,india,2020,3,1,19
+212,214,"stumbling upon an old journal, nostalgia flooding in waves, carrying me to moments long gone.",,2018-07-10 15:45:00,journalkeeper,twitter,#nostalgia #journalmoments,10.0,20.0,canada,2018,7,10,15
+213,215,"a tapestry of conflicting feelings, weaving through uncertainty, caught in the threads of ambivalence.",,2022-01-05 10:30:00,threadweaver,instagram,#ambivalence #conflictingfeelings,12.0,25.0,uk,2022,1,5,10
+214,216,"embracing the flaws, finding acceptance in imperfection, a journey towards self-love.",,2021-08-20 16:20:00,selfloveadvocate,facebook,#acceptance #selflovejourney,15.0,30.0,australia,2021,8,20,16
+215,217,"determination burning like a wildfire, overcoming obstacles, turning dreams into reality.",,2019-11-03 13:45:00,dreamchaser,twitter,#determination #dreamsintoreality,18.0,35.0,usa,2019,11,3,13
+216,218,"tranquil moments by the ocean, serenity washing over, a peaceful retreat within the waves' embrace.",,2020-04-12 19:30:00,oceansoul,instagram,#serenity #oceanretreat,25.0,50.0,canada,2020,4,12,19
+217,219,"exploring new horizons with the spark of curiosity, an adventurer in the vast landscape of knowledge.",,2022-04-15 08:45:00,horizonexplorer,facebook,#curiosity #newhorizons,22.0,45.0,india,2022,4,15,8
+218,220,"drifting through the day with a nonchalant demeanor, embracing the art of indifference.",,2023-02-10 17:00:00,nonchalantspirit,twitter,#indifference #driftingthroughlife,9.0,18.0,uk,2023,2,10,17
+219,221,"wrestling with thoughts, a perplexed mind lost in the labyrinth of life's complexities.",,2020-08-05 12:15:00,complexthinker,instagram,#confusion #perplexedmind,14.0,28.0,australia,2020,8,5,12
+220,222,"immersed in a state of emotional numbness, a shield against the storm of daily struggles.",,2021-12-01 15:30:00,shieldedheart,facebook,#numbness #emotionalshield,10.0,20.0,usa,2021,12,1,15
+221,223,"a melancholic symphony playing in the background, the soundtrack of a wistful heart.",,2019-03-25 21:00:00,symphonysoul,twitter,#melancholy #wistfulheart,13.0,26.0,canada,2019,3,25,21
+222,224,"flipping through the pages of an old yearbook, nostalgia painting smiles and tears on my face.",,2017-06-18 14:45:00,yearbookexplorer,instagram,#nostalgia #yearbookmemories,12.0,25.0,india,2017,6,18,14
+223,225,"torn between opposing emotions, an ambivalence that colors my decisions with shades of uncertainty.",,2022-07-08 11:30:00,decisivedilemma,facebook,#ambivalence #shadesofuncertainty,15.0,30.0,australia,2022,7,8,11
+224,226,"embracing life's imperfections, finding acceptance in the journey, scars and all.",,2023-05-15 16:20:00,imperfectharmony,twitter,#acceptance #imperfectjourney,18.0,36.0,canada,2023,5,15,16
+225,227,"a fiery determination burning within, fueled by the vision of reaching unparalleled heights.",,2021-09-10 14:45:00,visionaryspirit,instagram,#determination #unparalleledheights,20.0,40.0,uk,2021,9,10,14
+226,228,"basking in the serenity of a quiet forest, where the whispers of nature bring peace to the soul.",,2020-02-28 18:30:00,forestdreamer,facebook,#serenity #naturewhispers,25.0,50.0,usa,2020,2,28,18
+227,231,"indifferent to the noise of the world, a silent observer in the midst of life's cacophony.",,2023-03-10 16:30:00,silentspectator,instagram,#indifference #silentobserver,9.0,18.0,india,2023,3,10,16
+228,232,"navigating through the labyrinth of thoughts, confusion a constant companion in the maze of ideas.",,2021-05-02 11:45:00,mazenavigator,facebook,#confusion #thoughtlabyrinth,14.0,28.0,australia,2021,5,2,11
+229,233,"an impenetrable numbness shields me from the emotional storms, a fortress of stoic resilience.",,2019-10-18 14:30:00,resilientfortress,twitter,#numbness #stoicresilience,11.0,22.0,uk,2019,10,18,14
+230,234,"melancholy painting the world in hues of nostalgia, a canvas of bittersweet memories.",,2020-01-05 20:00:00,canvasdreamer,instagram,#melancholy #bittersweetmemories,13.0,26.0,usa,2020,1,5,20
+231,235,"a journey into the past, flipping through the pages of an old diary, nostalgia taking the lead.",,2018-08-10 15:45:00,diaryexplorer,facebook,#nostalgia #diaryjourney,12.0,25.0,canada,2018,8,10,15
+232,236,"ambivalence clouding decisions, caught in the crossroads of conflicting emotions.",,2022-01-15 10:30:00,crossroadstraveler,twitter,#ambivalence #conflictingemotions,15.0,30.0,india,2022,1,15,10
+233,237,"embracing imperfections, finding acceptance in the mosaic of life's beautiful chaos.",,2021-07-20 16:20:00,mosaicdreamer,instagram,#acceptance #beautifulchaos,18.0,36.0,australia,2021,7,20,16
+234,238,"determination as the driving force, propelling me forward on the path to extraordinary achievements.",,2019-12-03 13:45:00,pathfinderspirit,facebook,#determination #extraordinarypath,20.0,40.0,usa,2019,12,3,13
+235,239,"seeking serenity in the melody of raindrops, a tranquil escape from the noise of everyday life.",,2020-04-12 19:30:00,raindropharmony,twitter,#serenity #raindropmelody,25.0,50.0,canada,2020,4,12,19
+236,240,"curiosity driving the exploration of the unknown, a seeker of knowledge in uncharted territories.",,2022-05-08 08:45:00,seekerofunknowns,instagram,#curiosity #seekerofknowledge,22.0,45.0,uk,2022,5,8,8
+237,241,"drifting through the day with an air of nonchalance, indifferent to the trivialities of life.",,2023-02-22 17:00:00,nonchalantwanderer,facebook,#indifference #driftingthroughlife,9.0,18.0,india,2023,2,22,17
+238,242,"lost in the labyrinth of thoughts, confusion casting shadows on the quest for clarity.",,2020-06-05 12:15:00,shadowedseeker,twitter,#confusion #labyrinthofthoughts,14.0,28.0,australia,2020,6,5,12
+239,243,"wrapped in the cloak of emotional numbness, a shield against the storms of life's turbulence.",,2021-11-30 15:30:00,turbulentshield,instagram,#numbness #emotionalstorms,10.0,20.0,canada,2021,11,30,15
+240,244,"melancholy as a companion, painting the canvas of life with the brushstrokes of wistful yearning.",,2019-02-25 21:00:00,wistfulpainter,facebook,#melancholy #wistfulyearning,13.0,26.0,uk,2019,2,25,21
+241,245,"leafing through the pages of an old photo album, nostalgia weaving tales of laughter and tears.",,2017-05-18 14:45:00,taleweaver,twitter,#nostalgia #photoalbumstories,12.0,25.0,usa,2017,5,18,14
+242,246,"ambivalence in the air, caught between the crossroads of conflicting emotions and decisions.",,2022-08-05 11:30:00,crossroadsexplorer,instagram,#ambivalence #crossroadsconfusion,15.0,30.0,canada,2022,8,5,11
+243,247,"embracing the beauty in imperfections, finding acceptance in the mosaic of life's unpredictable art.",,2023-06-15 16:20:00,mosaicartist,facebook,#acceptance #unpredictableart,18.0,36.0,australia,2023,6,15,16
+244,248,"determination ablaze, forging a path through challenges, sculpting dreams into tangible realities.",,2021-10-10 14:45:00,dreamsculptor,twitter,#determination #sculptingdreams,20.0,40.0,uk,2021,10,10,14
+245,249,"immerse in the serenity of a moonlit night, where the quiet whispers of nature bring peace to the soul.",,2020-05-12 19:30:00,moonlitsoul,instagram,#serenity #moonlitpeace,25.0,50.0,usa,2020,5,12,19
+246,250,"fueled by curiosity, venturing into uncharted realms, a fearless explorer of the mysteries of the world.",,2022-12-01 09:15:00,fearlessexplorer,facebook,#curiosity #fearlessexplorer,22.0,44.0,india,2022,12,1,9
+247,251,"wrapped in the cloak of emotional numbness, a shield against the storms of life's turbulence.",,2021-11-30 15:30:00,turbulentshield,instagram,#numbness #emotionalstorms,10.0,20.0,canada,2021,11,30,15
+248,252,"dancing through life with the exuberance of a carefree spirit, embracing joy and zest at every turn.",,2018-07-12 17:45:00,joyfuldancer,twitter,#zest #carefreespirit,15.0,30.0,usa,2018,7,12,17
+249,253,"basking in the golden glow of contentment, a serene river flowing through the landscape of the heart.",,2020-09-05 20:10:00,serenebasker,facebook,#contentment #goldenglow,18.0,36.0,australia,2020,9,5,20
+250,254,"gazing towards the horizon with hopeful eyes, painting a canvas of dreams illuminated by the sun of optimism.",,2022-04-18 08:00:00,dreampainter,instagram,#hopeful #canvasofdreams,12.0,24.0,india,2022,4,18,8
+251,255,"standing tall, proud as an oak, the branches of achievement reaching towards the sky of accomplishment.",,2019-12-10 12:20:00,oakachiever,twitter,#proud #branchesofachievement,25.0,50.0,canada,2019,12,10,12
+252,256,"a heart overflowing with gratitude, a garden where appreciation blooms in the soil of kindness and connection.",,2023-02-28 09:45:00,heartgardener,facebook,#grateful #blossomingconnection,20.0,40.0,usa,2023,2,28,9
+253,257,"extending a hand, empathetic threads weaving a tapestry of understanding, embracing the joys and sorrows of others.",,2018-04-03 14:15:00,threadweaver,instagram,#empathetic #tapestryofunderstanding,15.0,30.0,uk,2018,4,3,14
+254,258,"compassionate clouds, heavy with care, showering empathy on the parched grounds of human suffering.",,2022-06-20 10:30:00,cloudcaretaker,twitter,#compassionate #showerofempathy,18.0,36.0,australia,2022,6,20,10
+255,259,"playfully dancing in the rain of laughter, a whimsical spirit twirling in the puddles of joy and lightheartedness.",,2020-07-08 18:00:00,raindancer,facebook,#playful #danceintherain,22.0,44.0,canada,2020,7,8,18
+256,260,"soaring on the wings of a free spirit, unburdened by the chains of conformity, painting the sky with independence.",,2021-08-15 11:10:00,skypainter,instagram,#freespirit #paintingthesky,20.0,40.0,india,2021,8,15,11
+257,261,"bathed in the glow of inspiration, a creative phoenix rising from the ashes of ordinary thoughts to explore new realms.",,2019-10-25 16:50:00,phoenixexplorer,twitter,#inspired #creativephoenix,15.0,30.0,uk,2019,10,25,16
+258,262,"navigating the sea of hope, sailing towards the sunrise of possibilities, confident in the ship of positive anticipation.",,2023-10-05 07:30:00,sunrisenavigator,facebook,#hopeful #sunriseofpossibilities,12.0,24.0,usa,2023,10,5,7
+259,263,"striding with confidence, footprints of self-assuredness imprinted on the sands of challenges conquered and victories claimed.",,2022-02-15 13:15:00,sandstrider,instagram,#confident #footprintsofassuredness,25.0,50.0,australia,2022,2,15,13
+260,264,"lost in the symphony of the night, a moonlit serenade that whispers tales of wanderlust and moonlit dreams.",,2021-05-08 22:00:00,nightserenader,twitter,#serenity #moonlitserenade,13.0,26.0,canada,2021,5,8,22
+261,265,"unveiling the layers of curiosity, a labyrinth of questions leading to the treasure troves of undiscovered knowledge.",,2020-11-29 14:45:00,knowledgeseeker,instagram,#curiosity #labyrinthofquestions,17.0,34.0,usa,2020,11,29,14
+262,266,"in the embrace of the autumn breeze, leaves of ambivalence dancing in a waltz between choices and uncertainties.",,2019-09-14 10:20:00,breezewaltzer,facebook,#ambivalence #autumnwaltz,14.0,28.0,uk,2019,9,14,10
+263,267,"gratitude as a guiding star, navigating the constellation of blessings in the vast universe of life's precious moments.",,2022-03-12 19:55:00,starnavigator,twitter,#grateful #guidingstar,19.0,38.0,australia,2022,3,12,19
+264,268,"with a zestful heart, sprinting through fields of enthusiasm, chasing sunbeams and laughter in the meadows of joy.",,2023-03-30 16:30:00,meadowsprinter,instagram,#zest #fieldsofenthusiasm,16.0,32.0,india,2023,3,30,16
+265,269,"a compassionate rain, tears of empathy falling gently, nurturing the seeds of kindness in the garden of human connections.",,2021-07-01 12:10:00,rainnurturer,facebook,#compassionate #tearsofempathy,21.0,42.0,canada,2021,7,1,12
+266,270,"proudly scaling the peaks of achievement, a mountaineer conquering challenges and planting the flag of success.",,2020-01-05 08:45:00,peakconqueror,twitter,#proud #scalingpeaks,23.0,46.0,usa,2020,1,5,8
+267,271,"embraced by the hopeful dawn, a gardener sowing seeds of optimism, tending to the blooms of a brighter tomorrow.",,2022-07-17 06:15:00,dawngardener,instagram,#hopeful #seedsofoptimism,14.0,28.0,uk,2022,7,17,6
+268,272,"a playful escapade in the carnival of life, carousel laughter and cotton candy dreams swirling in the joyous atmosphere.",,2018-08-22 17:20:00,carnivaldreamer,facebook,#playful #carnivalescapade,24.0,48.0,australia,2018,8,22,17
+269,273,"floating on clouds of inspiration, an artist painting the sky with strokes of creativity, creating a masterpiece of dreams.",,2021-12-08 14:30:00,skyartist,twitter,#inspired #cloudsofcreativity,18.0,36.0,india,2021,12,8,14
+270,274,"navigating the river of contentment, a serene boat cruise through the tranquil waters of inner peace and acceptance.",,2019-04-27 09:50:00,rivernavigator,instagram,#contentment #tranquilwaters,20.0,40.0,canada,2019,4,27,9
+271,275,"with empathy as a lantern, wandering through the dark alleys of sorrow, illuminating the path with compassion and care.",,2023-09-03 21:40:00,lanternwanderer,facebook,#empathetic #lanternofcompassion,16.0,32.0,usa,2023,9,3,21
+272,276,"a free spirit soaring on the wings of dreams, leaving trails of independence in the azure sky of boundless possibilities.",,2020-06-10 10:05:00,dreamsoarer,twitter,#freespirit #wingsofdreams,22.0,44.0,uk,2020,6,10,10
+273,277,"bathed in the golden hues of gratefulness, a sunset of appreciation casting its warm glow on the landscapes of the heart.",,2022-04-01 18:30:00,sunsetadmirer,instagram,#grateful #goldenhues,19.0,38.0,australia,2022,4,1,18
+274,278,"confident strides in the dance of life, a ballroom where self-assuredness leads, twirling through challenges with grace.",,2021-01-15 13:00:00,dancestrider,facebook,#confident #danceoflife,23.0,46.0,canada,2021,1,15,13
+275,279,"hopeful whispers of wind, carrying the promises of a brighter tomorrow, a symphony of optimism in the air of possibilities.",,2023-05-06 07:20:00,windwhisperer,twitter,#hopeful #brightertomorrows,15.0,30.0,india,2023,5,6,7
+276,280,"playfully juggling responsibilities, a circus performer balancing the acts of work and joy, tossing laughter into the air.",,2019-11-18 15:15:00,jugglingartist,instagram,#playful #jugglingresponsibilities,25.0,50.0,usa,2019,11,18,15
+277,281,"whispering tales of inspiration to the stars, a storyteller crafting constellations from the threads of imagination.",,2020-08-29 20:45:00,starstoryteller,facebook,#inspired #talestothestars,14.0,28.0,uk,2020,8,29,20
+278,282,"charting a course through the waves of hopeful anticipation, a sailor steering towards the shores of dreams yet unexplored.",,2022-10-30 11:40:00,wavenavigator,twitter,#hopeful #sailorofdreams,17.0,34.0,australia,2022,10,30,11
+279,283,"a compassionate rain, tears of empathy falling gently, nurturing the seeds of kindness in the garden of human connections.",,2021-07-01 12:10:00,rainnurturer,instagram,#compassionate #tearsofempathy,21.0,42.0,canada,2021,7,1,12
+280,284,"proudly scaling the peaks of achievement, a mountaineer conquering challenges and planting the flag of success.",,2020-01-05 08:45:00,peakconqueror,twitter,#proud #scalingpeaks,23.0,46.0,usa,2020,1,5,8
+281,285,"embraced by the hopeful dawn, a gardener sowing seeds of optimism, tending to the blooms of a brighter tomorrow.",,2022-07-17 06:15:00,dawngardener,instagram,#hopeful #seedsofoptimism,14.0,28.0,uk,2022,7,17,6
+282,286,"a playful escapade in the carnival of life, carousel laughter and cotton candy dreams swirling in the joyous atmosphere.",,2018-08-22 17:20:00,carnivaldreamer,facebook,#playful #carnivalescapade,24.0,48.0,australia,2018,8,22,17
+283,287,"floating on clouds of inspiration, an artist painting the sky with strokes of creativity, creating a masterpiece of dreams.",,2021-12-08 14:30:00,skyartist,twitter,#inspired #cloudsofcreativity,18.0,36.0,india,2021,12,8,14
+284,288,"navigating the river of contentment, a serene boat cruise through the tranquil waters of inner peace and acceptance.",,2019-04-27 09:50:00,rivernavigator,instagram,#contentment #tranquilwaters,20.0,40.0,canada,2019,4,27,9
+285,289,"with empathy as a lantern, wandering through the dark alleys of sorrow, illuminating the path with compassion and care.",,2023-09-03 21:40:00,lanternwanderer,facebook,#empathetic #lanternofcompassion,16.0,32.0,usa,2023,9,3,21
+286,290,"a free spirit soaring on the wings of dreams, leaving trails of independence in the azure sky of boundless possibilities.",,2020-06-10 10:05:00,dreamsoarer,twitter,#freespirit #wingsofdreams,22.0,44.0,uk,2020,6,10,10
+287,291,"bathed in the golden hues of gratefulness, a sunset of appreciation casting its warm glow on the landscapes of the heart.",,2022-04-01 18:30:00,sunsetadmirer,instagram,#grateful #goldenhues,19.0,38.0,australia,2022,4,1,18
+288,292,"confident strides in the dance of life, a ballroom where self-assuredness leads, twirling through challenges with grace.",,2021-01-15 13:00:00,dancestrider,facebook,#confident #danceoflife,23.0,46.0,canada,2021,1,15,13
+289,293,"hopeful whispers of wind, carrying the promises of a brighter tomorrow, a symphony of optimism in the air of possibilities.",,2023-05-06 07:20:00,windwhisperer,twitter,#hopeful #brightertomorrows,15.0,30.0,india,2023,5,6,7
+290,294,"playfully juggling responsibilities, a circus performer balancing the acts of work and joy, tossing laughter into the air.",,2019-11-18 15:15:00,jugglingartist,instagram,#playful #jugglingresponsibilities,25.0,50.0,usa,2019,11,18,15
+291,295,"whispering tales of inspiration to the stars, a storyteller crafting constellations from the threads of imagination.",,2020-08-29 20:45:00,starstoryteller,facebook,#inspired #talestothestars,14.0,28.0,uk,2020,8,29,20
+292,296,"charting a course through the waves of hopeful anticipation, a sailor steering towards the shores of dreams yet unexplored.",,2022-10-30 11:40:00,wavenavigator,twitter,#hopeful #sailorofdreams,17.0,34.0,australia,2022,10,30,11
+293,297,"a compassionate rain, tears of empathy falling gently, nurturing the seeds of kindness in the garden of human connections.",,2021-07-01 12:10:00,rainnurturer,instagram,#compassionate #tearsofempathy,21.0,42.0,canada,2021,7,1,12
+294,298,"proudly scaling the peaks of achievement, a mountaineer conquering challenges and planting the flag of success.",,2020-01-05 08:45:00,peakconqueror,twitter,#proud #scalingpeaks,23.0,46.0,usa,2020,1,5,8
+295,299,"embraced by the hopeful dawn, a gardener sowing seeds of optimism, tending to the blooms of a brighter tomorrow.",,2022-07-17 06:15:00,dawngardener,instagram,#hopeful #seedsofoptimism,14.0,28.0,india,2022,7,17,6
+296,300,"a playful escapade in the carnival of life, carousel laughter and cotton candy dreams swirling in the joyous atmosphere.",,2018-08-22 17:20:00,carnivaldreamer,facebook,#playful #carnivalescapade,24.0,48.0,australia,2018,8,22,17
+297,301,"drowning in the abyss of despair, a heart shattered into fragments, lost in the echoing silence of hopelessness.",,2021-09-15 16:00:00,shatteredheart,instagram,#despair #echoingsilence,8.0,16.0,canada,2021,9,15,16
+298,302,"bitterness festering like a venomous vine, entwining the soul in a web of resentment, poisoning the garden of peace.",,2019-03-08 14:20:00,venomoussoul,facebook,#bitterness #resentmentweb,12.0,24.0,uk,2019,3,8,14
+299,303,"wandering through the desert of loneliness, each step a heavy sigh, mirages of connection shimmering but never materializing.",,2017-07-20 11:45:00,desertwanderer,twitter,#loneliness #miragesofconnection,15.0,30.0,usa,2017,7,20,11
+300,304,"yearning for a touch that's not there, echoes of a distant warmth haunting the heart in the cold embrace of solitude.",,2020-11-02 19:30:00,coldembrace,instagram,#yearning #distantwarmth,10.0,20.0,australia,2020,11,2,19
+301,305,"eyes wide open in the night, fearful shadows dancing on the walls, the mind a prisoner of imagined horrors.",,2022-05-12 02:00:00,nightprisoner,facebook,#fearful #imaginedhorrors,18.0,36.0,india,2022,5,12,2
+302,306,"apprehensive steps on the tightrope of uncertainty, a balancing act where the fall seems inevitable, anxiety a constant companion.",,2023-04-08 13:15:00,tightropewalker,twitter,#apprehensive #balancingact,14.0,28.0,uk,2023,4,8,13
+303,307,"overwhelmed by the weight of the world, atlas with trembling shoulders, each responsibility a boulder in the landscape of exhaustion.",,2021-06-25 17:50:00,atlasbearer,instagram,#overwhelmed #bouldersofexhaustion,22.0,44.0,canada,2021,6,25,17
+304,308,"jealousy, a green-eyed monster, lurking in the shadows, casting a dark cloud over the sunshine of others' success.",,2019-08-30 10:10:00,greenmonster,facebook,#jealous #greeneyedmonster,16.0,32.0,usa,2019,8,30,10
+305,309,"devastated by the storm of betrayal, the wreckage of trust scattered like debris, a heart torn by the winds of broken promises.",,2022-08-03 15:30:00,stormsurvivor,twitter,#devastated #windsofbrokenpromises,25.0,50.0,australia,2022,8,3,15
+306,310,"frustrated fingers tapping on the keyboard, a symphony of annoyance composing an unsolvable puzzle of unmet expectations.",,2020-12-17 09:20:00,puzzlecomposer,instagram,#frustrated #unsolvablepuzzle,12.0,24.0,india,2020,12,17,9
+307,311,"envious eyes fixated on the gilded prize, a heartache fueled by the painful desire for possessions that seem forever out of reach.",,2021-02-28 22:45:00,gildedheartache,facebook,#envious #gildedprize,20.0,40.0,usa,2021,2,28,22
+308,312,"dismissive glances, a fortress built with indifference, walls impenetrable to the pleas of understanding and recognition.",,2018-05-10 14:00:00,indifferentfort,twitter,#dismissive #impenetrablewalls,14.0,28.0,uk,2018,5,10,14
+309,313,"shattered dreams lie on the floor like fragments of glass, a mosaic of disappointment crafted by the hands of frustration.",,2022-01-07 11:10:00,dreammosaic,instagram,#frustrated #mosaicofdisappointment,15.0,30.0,canada,2022,1,7,11
+310,314,"loneliness, a silent companion in the night, the only echo in the chamber of solitude, a heart's solitary nocturne.",,2019-09-19 03:30:00,nocturnalecho,facebook,#loneliness #solitarynocturne,18.0,36.0,australia,2019,9,19,3
+311,315,"fearful whispers in the dark, the mind haunted by the specter of the unknown, shadows dancing to the rhythm of anxiety's tune.",,2023-07-14 23:00:00,darkwhispers,twitter,#fearful #specteroftheunknown,13.0,26.0,uk,2023,7,14,23
+312,316,"bitterness, a bitter aftertaste lingering on the tongue, each word a reminder of wounds that refuse to heal with the passing of time.",,2020-04-05 16:20:00,lingeringtaste,instagram,#bitterness #bitteraftertaste,10.0,20.0,india,2020,4,5,16
+313,317,"overwhelmed by the cacophony of expectations, a drowning soul in the tempest of pressure, struggling to stay afloat.",,2021-11-29 08:45:00,tempestsurvivor,facebook,#overwhelmed #drowningsoul,20.0,40.0,usa,2021,11,29,8
+314,318,"jealousy, a venom that seeps through the veins, poisoning the heart and turning it into a breeding ground for discontent.",,2019-12-12 17:00:00,venomousheart,twitter,#jealous #heartofdiscontent,16.0,32.0,australia,2019,12,12,17
+315,319,"devastated by the revelation of betrayal, the trust shattered like fragile glass, leaving shards of pain in its wake.",,2022-05-20 14:50:00,fragiletrust,instagram,#devastated #shatteredtrust,25.0,50.0,canada,2022,5,20,14
+316,320,"frustrated attempts to mend a broken connection, the threads of understanding slipping through the fingers like grains of sand.",,2020-09-03 12:15:00,brokenthreads,facebook,#frustrated #slippingthreads,14.0,28.0,uk,2020,9,3,12
+317,321,"envious gazes cast upon the podium of success, a bitter pill swallowed, the taste lingering as a constant reminder of unattained heights.",,2021-02-10 19:30:00,successpill,twitter,#envious #bitterpill,20.0,40.0,usa,2021,2,10,19
+318,322,"dismissive gestures, a curtain drawn to shield the vulnerability, a stage where emotions take a backseat to the performance of indifference.",,2018-08-18 14:40:00,curtainshield,instagram,#dismissive #indifferenceperformance,12.0,24.0,australia,2018,8,18,14
+319,323,"despair like a heavy fog, enveloping every thought, blurring the path ahead, a journey in the labyrinth of utter hopelessness.",,2022-02-28 21:00:00,foggylabyrinth,facebook,#despair #labyrinthofhopelessness,8.0,16.0,canada,2022,2,28,21
+320,324,"bitterness, a bitter chill in the air, freezing moments into icicles of resentment that dangle precariously over the landscape of memory.",,2019-10-15 10:30:00,icyresentment,twitter,#bitterness #iciclesofresentment,15.0,30.0,uk,2019,10,15,10
+321,325,"loneliness, a solitary moon in a starless sky, casting a cold glow on the landscape of isolation, where echoes bounce in empty spaces.",,2017-12-01 18:50:00,solitarymoon,instagram,#loneliness #starlesssky,18.0,36.0,usa,2017,12,1,18
+322,326,"yearning for the warmth of a vanished sun, a heartache painted in the hues of a sunset that never graced the horizon.",,2020-04-18 16:15:00,vanishedsunset,facebook,#yearning #huesofsunset,10.0,20.0,australia,2020,4,18,16
+323,327,"fearful eyes scanning the shadows, a prisoner of the night, terrorized by the lurking monsters born from the mind's darkest corners.",,2023-01-07 03:30:00,nightprisoner,twitter,#fearful #lurkingmonsters,18.0,36.0,india,2023,1,7,3
+324,328,"apprehensive whispers in the wind, a forecast of uncertainty, the mind's weather vane spinning wildly in the storm of doubt.",,2021-06-10 10:00:00,windwhisperer,instagram,#apprehensive #stormofdoubt,14.0,28.0,canada,2021,6,10,10
+325,329,"overwhelmed by the maze of expectations, a minotaur of pressure lurking in the labyrinth, waiting to devour the spirit of resilience.",,2020-02-22 15:20:00,mazeexplorer,facebook,#overwhelmed #minotaurofpressure,22.0,44.0,usa,2020,2,22,15
+326,330,"jealousy, a festering wound, the pain intensifying with each glance at the garden of others' achievements, blooming beyond the fence.",,2018-03-17 14:45:00,woundedgarden,twitter,#jealous #bloomingachievements,16.0,32.0,uk,2018,3,17,14
+327,331,"devastated, a heart in ruins, the echoes of shattered dreams reverberating in the chambers, a requiem for what once was whole.",,2022-10-28 11:15:00,ruinedheart,instagram,#devastated #echoesofshattereddreams,25.0,50.0,australia,2022,10,28,11
+328,332,"frustrated attempts to untangle the knot of confusion, the threads of understanding slipping further into the labyrinth of miscommunication.",,2020-11-01 12:30:00,knotuntangler,facebook,#frustrated #labyrinthofmiscommunication,14.0,28.0,india,2020,11,1,12
+329,333,"envious eyes locked on the treasure chest of opportunities, a heartache fueled by the desire for keys that seem forever elusive.",,2021-01-15 22:10:00,elusivekeys,twitter,#envious #desireforkeys,20.0,40.0,usa,2021,1,15,22
+330,334,"dismissive gestures, a curtain drawn to shield the vulnerability, a stage where emotions take a backseat to the performance of indifference.",,2018-08-18 14:00:00,indifferentfort,instagram,#dismissive #indifferenceperformance,12.0,24.0,australia,2018,8,18,14
+331,335,"shattered dreams lie on the floor like fragments of glass, a mosaic of disappointment crafted by the hands of frustration.",,2022-01-07 11:10:00,dreammosaic,twitter,#frustrated #mosaicofdisappointment,15.0,30.0,canada,2022,1,7,11
+332,336,"loneliness, a silent companion in the night, the only echo in the chamber of solitude, a heart's solitary nocturne.",,2019-09-19 03:30:00,nocturnalecho,facebook,#loneliness #solitarynocturne,18.0,36.0,australia,2019,9,19,3
+333,337,awe-struck by the breathtaking sunrise over the mountains.,,2022-04-03 06:15:00,natureadmirer,instagram,#awe #breathtakingsunrise,28.0,55.0,usa,2022,4,3,6
+334,338,navigating through the challenges with determination.,,2023-10-12 10:30:00,goalpursuer,twitter,#determination #challenges,15.0,30.0,canada,2023,10,12,10
+335,339,nostalgia hits while flipping through an old photo album.,,2019-06-28 19:00:00,memorylane,facebook,#nostalgia #oldmemories,22.0,45.0,uk,2019,6,28,19
+336,340,thrilled to witness the grandeur of a cultural festival.,,2020-09-15 14:45:00,cultureenthusiast,instagram,#thrill #culturalcelebration,40.0,80.0,india,2020,9,15,14
+337,341,calmness found in the rhythm of raindrops on the windowpane.,,2017-11-08 21:20:00,rainwatcher,twitter,#calmness #rainydays,18.0,35.0,australia,2017,11,8,21
+338,342,overwhelmed by the support received during a personal challenge.,,2021-05-20 17:30:00,personaljourney,facebook,#overwhelmed #supportivecommunity,25.0,50.0,usa,2021,5,20,17
+339,343,excitement builds as the countdown to a long-awaited vacation begins.,,2023-01-10 12:00:00,vacationdreamer,instagram,#excitement #vacationcountdown,30.0,60.0,france,2023,1,10,12
+340,344,"reflecting on life's journey, grateful for the lessons learned.",,2018-12-05 08:45:00,lifelearner,twitter,#gratitude #lifelessons,35.0,70.0,brazil,2018,12,5,8
+341,345,bittersweet emotions arise while bidding farewell to a dear friend.,,2020-03-15 18:30:00,farewellsender,instagram,#bittersweet #farewell,20.0,40.0,japan,2020,3,15,18
+342,346,curiosity sparked by exploring a mysterious ancient ruin.,,2016-08-22 15:10:00,historyexplorer,facebook,#curiosity #ancientdiscovery,18.0,35.0,greece,2016,8,22,15
+343,347,admiration for the intricate details of a handcrafted masterpiece.,,2019-08-20 16:00:00,craftenthusiast,instagram,#admiration #handcraftedart,25.0,50.0,usa,2019,8,20,16
+344,348,overjoyed by the warmth of a cozy fireplace on a winter evening.,,2021-12-08 19:30:00,winterlover,twitter,#overjoyed #winterwarmth,18.0,35.0,canada,2021,12,8,19
+345,349,inspiration strikes while observing the colors of a vibrant sunset.,,2020-06-10 20:45:00,sunsetwatcher,instagram,#inspiration #colorfulsunset,30.0,60.0,uk,2020,6,10,20
+346,350,motivated to achieve fitness goals after an invigorating workout.,,2022-02-28 07:15:00,fitnessjunkie,facebook,#motivation #fitnessgoals,40.0,80.0,australia,2022,2,28,7
+347,351,gratitude for the simple joys found in a cup of morning coffee.,,2017-04-15 08:00:00,coffeelover,twitter,#gratitude #morningcoffee,22.0,45.0,india,2017,4,15,8
+348,352,feeling empowered after conquering a challenging hiking trail.,,2018-09-05 14:20:00,hikingexplorer,instagram,#empowerment #hikingadventure,35.0,70.0,usa,2018,9,5,14
+349,353,amused by the antics of playful kittens during playtime.,,2022-10-22 12:45:00,kittyobserver,facebook,#amusement #playfulkittens,15.0,30.0,canada,2022,10,22,12
+350,354,contemplating life's mysteries under the starry night sky.,,2016-07-02 23:30:00,stargazer,twitter,#contemplation #starrynight,28.0,55.0,uk,2016,7,2,23
+351,355,joyful reunion with long-lost friends after years of separation.,,2020-11-18 17:10:00,friendshiprenewal,instagram,#joyfulreunion #friendship,20.0,40.0,india,2020,11,18,17
+352,356,excitement builds while preparing for a surprise celebration.,,2023-03-05 15:00:00,celebrationplanner,facebook,#excitement #surprisecelebration,30.0,60.0,australia,2023,3,5,15
+353,357,satisfaction derived from successfully completing a diy project.,,2015-12-01 11:30:00,diyenthusiast,twitter,#satisfaction #diyproject,25.0,50.0,usa,2015,12,1,11
+354,358,feeling blessed for the supportive community in times of need.,,2021-09-10 09:45:00,communityhelper,instagram,#blessed #supportivecommunity,18.0,35.0,uk,2021,9,10,9
+355,359,captivated by the serenity of a tranquil garden in full bloom.,,2018-05-12 14:20:00,gardenenthusiast,facebook,#serenity #tranquilgarden,22.0,45.0,canada,2018,5,12,14
+356,360,anticipation for an upcoming adventure in an exotic destination.,,2022-07-25 10:00:00,wanderlust,twitter,#anticipation #adventureawaits,40.0,80.0,india,2022,7,25,10
+357,361,reflecting on personal growth achieved through life experiences.,,2019-03-08 18:30:00,growthseeker,instagram,#reflection #personalgrowth,35.0,70.0,usa,2019,3,8,18
+358,362,nostalgic memories flood in while revisiting childhood favorites.,,2017-01-28 21:15:00,childhoodmemories,facebook,#nostalgia #childhoodfavorites,20.0,40.0,australia,2017,1,28,21
+359,363,appreciation for the vibrant culture experienced during travel.,,2016-11-14 13:45:00,cultureexplorer,twitter,#appreciation #culturalexperience,28.0,55.0,uk,2016,11,14,13
+360,364,confidence soars after overcoming public speaking anxiety.,,2020-04-02 17:30:00,publicspeaker,instagram,#confidence #overcominganxiety,15.0,30.0,usa,2020,4,2,17
+361,365,contentment in the midst of a family gathering filled with laughter.,,2023-01-15 19:00:00,familycelebration,facebook,#contentment #familylaughter,25.0,50.0,canada,2023,1,15,19
+362,366,enthusiasm for learning new skills and expanding knowledge.,,2018-08-07 12:15:00,lifelonglearner,twitter,#enthusiasm #skillbuilding,30.0,60.0,india,2018,8,7,12
+363,367,surprise and delight at discovering a hidden gem in the city.,,2019-10-18 16:45:00,cityexplorer,instagram,#surprise #hiddengem,18.0,35.0,uk,2019,10,18,16
+364,368,a sense of accomplishment after completing a challenging workout.,,2022-06-30 07:00:00,fitnessachiever,facebook,#accomplishment #fitnesssuccess,22.0,45.0,australia,2022,6,30,7
+365,369,wonderment at the beauty of a double rainbow after the rain.,,2017-06-12 18:20:00,rainbowchaser,twitter,#wonderment #doublerainbow,35.0,70.0,usa,2017,6,12,18
+366,370,optimism for a bright future amidst challenging times.,,2021-07-05 09:30:00,futureoptimist,instagram,#optimism #brightfuture,20.0,40.0,canada,2021,7,5,9
+367,371,pride in achieving a personal milestone in career progression.,,2016-04-15 14:50:00,careerachiever,facebook,#pride #careermilestone,28.0,55.0,uk,2016,4,15,14
+368,372,happiness blooms like flowers in a garden on a sunny day.,,2020-02-10 11:15:00,sunnydayenthusiast,twitter,#happiness #sunnyday,15.0,30.0,india,2020,2,10,11
+369,373,elation over discovering a rare book in a quaint bookstore.,,2018-09-22 16:30:00,bookworm,instagram,#elation #rarebookdiscovery,40.0,80.0,usa,2018,9,22,16
+370,374,curiosity piqued by the mysteries of an ancient archaeological site.,,2015-11-08 10:00:00,archaeologyenthusiast,facebook,#curiosity #ancientmysteries,18.0,35.0,australia,2015,11,8,10
+371,375,mesmerized by the cosmic dance of fireflies on a moonlit night.,,2022-08-10 22:00:00,nightskyobserver,instagram,#enchantment #cosmicfireflies,25.0,50.0,brazil,2022,8,10,22
+372,376,intrigued by the symphony of colors in an abstract art exhibition.,,2019-04-05 17:30:00,artconnoisseur,twitter,#intrigue #abstractart,18.0,35.0,france,2019,4,5,17
+373,377,giggles and joy echo in the air during a children's playdate.,,2020-12-15 15:45:00,playfulparent,facebook,#playfuljoy #childrensplaydate,22.0,45.0,japan,2020,12,15,15
+374,378,enveloped in serenity while practicing mindfulness by the lake.,,2017-10-20 08:15:00,zenseeker,instagram,#mindfulness #laketranquility,35.0,70.0,canada,2017,10,20,8
+375,379,chasing dreams like a kite soaring high in the vast open sky.,,2021-02-28 13:00:00,skydreamer,twitter,#dreamchaser #skyhighdreams,30.0,60.0,australia,2021,2,28,13
+376,380,spellbound by the elegance of a ballroom dance under crystal chandeliers.,,2018-06-12 20:30:00,danceenthusiast,facebook,#elegance #ballroomdance,28.0,55.0,uk,2018,6,12,20
+377,381,whimsical delight in a world of fairy tales and magical creatures.,,2016-03-08 14:20:00,fairytaleexplorer,instagram,#whimsy #magicalworld,20.0,40.0,usa,2016,3,8,14
+378,382,pensive contemplation amid the ancient ruins of a forgotten civilization.,,2023-04-18 17:10:00,ruinsexplorer,twitter,#pensive #ancientcivilization,18.0,35.0,greece,2023,4,18,17
+379,383,embracing the thrill of speed on a rollercoaster's exhilarating twists.,,2020-07-25 12:45:00,rollercoasterfan,facebook,#thrill #rollercoasteradventure,22.0,45.0,germany,2020,7,25,12
+380,384,harmony resonates as musicians play a melody of unity and togetherness.,,2019-11-30 19:30:00,musicharmonist,instagram,#harmony #musicalunity,35.0,70.0,sweden,2019,11,30,19
+381,385,a burst of creativity in the quiet solitude of an artist's studio.,,2015-09-01 16:00:00,studioartist,twitter,#creativity #artistshaven,15.0,30.0,italy,2015,9,1,16
+382,386,radiant joy akin to blooming flowers on a sun-kissed spring morning.,,2022-05-05 10:15:00,springenthusiast,facebook,#radiance #springblooms,25.0,50.0,netherlands,2022,5,5,10
+383,387,a sense of wonder at the vastness of the cosmos on a stargazing night.,,2018-07-08 23:00:00,cosmosexplorer,instagram,#wonder #stargazingadventure,40.0,80.0,south africa,2018,7,8,23
+384,388,rejuvenated by the salty breeze and the sound of waves at the seaside.,,2021-09-20 14:30:00,seabreezelover,twitter,#rejuvenation #seasideescape,18.0,35.0,spain,2021,9,20,14
+385,389,whispers of inspiration from the rustling leaves in a serene forest.,,2016-11-15 11:45:00,forestdreamer,facebook,#inspiration #forestwhispers,28.0,55.0,portugal,2016,11,15,11
+386,390,savoring the warmth of a cup of cocoa on a chilly winter evening.,,2020-01-12 18:00:00,winterwarmth,instagram,#coziness #warmwinterevening,30.0,60.0,switzerland,2020,1,12,18
+387,391,heartfelt gratitude for the laughter shared during a family reunion.,,2017-12-28 19:15:00,familygatherer,facebook,#gratitude #familylaughter,22.0,45.0,austria,2017,12,28,19
+388,392,"embarking on a culinary adventure, savoring exotic flavors around the world.",,2019-03-02 20:20:00,culinaryexplorer,twitter,#adventure #culinaryjourney,35.0,70.0,belgium,2019,3,2,20
+389,393,euphoria floods in as the final puzzle piece clicks into place.,,2022-06-08 15:30:00,puzzlesolver,instagram,#euphoria #puzzlecompletion,20.0,40.0,denmark,2022,6,8,15
+390,394,awe-inspired by the grandeur of an ancient cathedral's intricate architecture.,,2018-08-18 14:45:00,cathedralvisitor,facebook,#awe #architecturalgrandeur,18.0,35.0,czech republic,2018,8,18,14
+391,395,captivated by the ethereal beauty of a field filled with fireflies.,,2022-08-10 22:00:00,nightskyobserver,instagram,#enchantment #fireflyfield,25.0,50.0,brazil,2022,8,10,22
+392,396,immersed in the enchanting melodies of a street musician's violin.,,2019-04-05 17:30:00,musiclover,twitter,#melodic #streetmusic,18.0,35.0,france,2019,4,5,17
+393,397,joyful laughter resonates through a lively summer carnival.,,2020-12-15 15:45:00,carnivalgoer,facebook,#festivejoy #summercarnival,22.0,45.0,japan,2020,12,15,15
+394,398,exploring the universe within during a mindful meditation session.,,2017-10-20 08:15:00,mindfulexplorer,instagram,#innerjourney #meditationbliss,35.0,70.0,canada,2017,10,20,8
+395,399,soaring like a free spirit on the winds of a coastal cliff.,,2021-02-28 13:00:00,coastalexplorer,twitter,#freedom #coastaladventure,30.0,60.0,australia,2021,2,28,13
+396,400,dazzled by the elegance of a masquerade ball's dazzling costumes.,,2018-06-12 20:30:00,masqueradeattendee,facebook,#dazzle #masqueradeelegance,28.0,55.0,uk,2018,6,12,20
+397,401,whimsical delight in a world of whimsical fairy tales.,,2016-03-08 14:20:00,fairytaleadventurer,instagram,#whimsy #fairytalemagic,20.0,40.0,usa,2016,3,8,14
+398,402,reflective contemplation amid the ruins of a forgotten era.,,2023-04-18 17:10:00,ruinsexplorer,twitter,#reflection #forgottenera,18.0,35.0,greece,2023,4,18,17
+399,403,riding the adrenaline rush on a rollercoaster's wild twists.,,2020-07-25 12:45:00,thrillseeker,facebook,#adrenaline #rollercoasterthrills,22.0,45.0,germany,2020,7,25,12
+400,404,harmony resonates as musicians play a symphony of unity.,,2019-11-30 19:30:00,musicharmonist,instagram,#harmony #musicalunity,35.0,70.0,sweden,2019,11,30,19
+401,405,a burst of artistic creativity in the quietude of an artist's studio.,,2015-09-01 16:00:00,studioartist,twitter,#artisticburst #studiocreativity,15.0,30.0,italy,2015,9,1,16
+402,406,radiant joy akin to blossoming flowers on a sunlit spring morning.,,2022-05-05 10:15:00,springenthusiast,facebook,#radiance #springblooms,25.0,50.0,netherlands,2022,5,5,10
+403,407,awe-inspired by the vastness of the cosmos on a stargazing night.,,2018-07-08 23:00:00,cosmosexplorer,instagram,#wonder #stargazingadventure,40.0,80.0,south africa,2018,7,8,23
+404,408,rejuvenated by the salty breeze and the sound of waves at the seaside.,,2021-09-20 14:30:00,seabreezelover,twitter,#rejuvenation #seasideescape,18.0,35.0,spain,2021,9,20,14
+405,409,whispers of inspiration from the rustling leaves in a serene forest.,,2016-11-15 11:45:00,forestdreamer,facebook,#inspiration #forestwhispers,28.0,55.0,portugal,2016,11,15,11
+406,410,savoring the warmth of a cup of cocoa on a chilly winter evening.,,2020-01-12 18:00:00,winterwarmth,instagram,#coziness #warmwinterevening,30.0,60.0,switzerland,2020,1,12,18
+407,411,heartfelt gratitude for the laughter shared during a family reunion.,,2017-12-28 19:15:00,familygatherer,facebook,#gratitude #familylaughter,22.0,45.0,austria,2017,12,28,19
+408,412,"embarking on a culinary odyssey, savoring flavors around the world.",,2019-03-02 20:20:00,culinaryexplorer,twitter,#culinaryodyssey #flavorsaroundtheworld,35.0,70.0,belgium,2019,3,2,20
+409,413,euphoria floods in as the final puzzle piece fits perfectly.,,2022-06-08 15:30:00,puzzlesolver,instagram,#euphoria #perfectpuzzle,20.0,40.0,denmark,2022,6,8,15
+410,414,awe-struck by the grandeur of an ancient cathedral's intricate architecture.,,2018-08-18 14:45:00,cathedralvisitor,facebook,#awe #architecturalgrandeur,18.0,35.0,czech republic,2018,8,18,14
+411,415,curiosity awakened by the mysteries of an ancient archaeological site.,,2015-11-08 10:00:00,archaeologyenthusiast,instagram,#curiosity #ancientmysteries,18.0,35.0,australia,2015,11,8,10
+412,416,giddy with excitement as the first snowflakes dance from the sky.,,2020-12-02 17:30:00,snowfallenthusiast,twitter,#excitement #snowfallmagic,22.0,45.0,canada,2020,12,2,17
+413,417,contentment envelops as the aroma of freshly baked bread fills the air.,,2017-06-10 12:15:00,breadlover,instagram,#contentment #freshbreadaroma,28.0,55.0,france,2017,6,10,12
+414,418,inspired by the resilience of a lone tree standing tall in a storm.,,2021-04-15 14:20:00,natureresilient,facebook,#resilience #standingtall,35.0,70.0,usa,2021,4,15,14
+415,419,"lost in the pages of a captivating novel, transported to another world.",,2019-09-28 19:45:00,bookworm,twitter,#immersion #captivatingnovel,20.0,40.0,uk,2019,9,28,19
+416,420,drenched in nostalgia while flipping through an old family photo album.,,2016-12-05 21:00:00,familyhistorian,instagram,#nostalgia #familyphotoalbum,25.0,50.0,india,2016,12,5,21
+417,421,spark of inspiration ignites like a shooting star in the night sky.,,2018-02-10 23:30:00,nightskywatcher,facebook,#spark #inspirationignited,30.0,60.0,australia,2018,2,10,23
+418,422,imbued with gratitude for the simple pleasure of a warm cup of tea.,,2023-02-15 08:30:00,teaenthusiast,twitter,#gratitude #warmtea,18.0,35.0,japan,2023,2,15,8
+419,423,marveling at the kaleidoscope of colors in a vibrant street market.,,2015-08-22 15:00:00,marketexplorer,instagram,#marvel #colorfulstreetmarket,22.0,45.0,brazil,2015,8,22,15
+420,424,awash with serenity as the sun sets over a tranquil lakeside retreat.,,2020-11-20 18:45:00,lakesideretreater,facebook,#serenity #tranquilsunset,28.0,55.0,germany,2020,11,20,18
+421,425,drowning in sorrow as memories of lost love resurface.,,2019-08-05 21:00:00,lostinlove,instagram,#heartbreak #lostlove,15.0,30.0,usa,2019,8,5,21
+422,426,numbness sets in as the weight of loneliness grows heavier.,,2021-02-12 16:45:00,solitudeseeker,twitter,#loneliness #heavyheart,18.0,35.0,canada,2021,2,12,16
+423,427,"tears fall like raindrops, mourning the end of a cherished friendship.",,2020-11-28 14:20:00,friendshipsend,facebook,#grief #lostfriendship,22.0,45.0,uk,2020,11,28,14
+424,428,"despair clouds the mind, feeling adrift in an endless sea of darkness.",,2016-05-15 22:30:00,lostindarkness,instagram,#despair #endlessdarkness,28.0,55.0,australia,2016,5,15,22
+425,429,"shattered by betrayal, trust crumbles like fragile glass.",,2018-09-10 13:15:00,brokentrust,twitter,#betrayal #shatteredtrust,22.0,45.0,germany,2018,9,10,13
+426,430,"aching heart, the symphony of pain plays in the silence of solitude.",,2022-03-20 19:30:00,silentsufferer,facebook,#suffering #heartachesymphony,25.0,50.0,brazil,2022,3,20,19
+427,431,"emotional storm, a whirlwind of sadness engulfs every thought.",,2017-07-18 17:45:00,stormyfeelings,instagram,#emotionalstorm #sadnesswhirlwind,30.0,60.0,india,2017,7,18,17
+428,432,"haunted by regrets, the ghost of the past lingers relentlessly.",,2018-12-15 10:00:00,lingeringghost,twitter,#regret #hauntedpast,18.0,35.0,france,2018,12,15,10
+429,433,"torn apart by grief, the echoes of loss reverberate through the soul.",,2015-06-28 21:15:00,echoesofloss,facebook,#grief #tornapart,28.0,55.0,italy,2015,6,28,21
+430,434,"isolation deepens, an emotional winter where warmth is but a distant memory.",,2020-04-02 14:20:00,winterofemotions,instagram,#isolation #emotionalwinter,35.0,70.0,japan,2020,4,2,14
+431,435,"soul-crushing disappointment, hopes shattered like fragile glass.",,2019-10-08 18:30:00,shatteredhopes,twitter,#disappointment #crushedhopes,20.0,40.0,spain,2019,10,8,18
+432,436,"painful echoes of a love once cherished, now lost in the abyss of time.",,2016-11-22 09:45:00,abyssoftime,facebook,#lostlove #painfulechoes,22.0,45.0,netherlands,2016,11,22,9
+433,437,"heartache deepens, a solitary journey through the abyss of despair.",,2022-08-18 22:00:00,solitarydescent,instagram,#despair #abyssofheartache,40.0,80.0,south africa,2022,8,18,22
+434,438,"melancholy lingers, a bittersweet serenade in the quietude of solitude.",,2017-03-12 23:30:00,serenadeofsolitude,twitter,#melancholy #quietserenade,18.0,35.0,uk,2017,3,12,23
+435,439,"bitterness like a poison, seeping into every crevice of the wounded heart.",,2015-12-15 16:15:00,poisonedheart,facebook,#bitterness #woundedheart,25.0,50.0,australia,2015,12,15,16
+436,440,"emotional exhaustion, the weight of the world crushing weary shoulders.",,2021-09-05 13:30:00,wearysoulcrushed,instagram,#exhaustion #crushedspirit,35.0,70.0,canada,2021,9,5,13
+437,441,"sorrowful echoes, a symphony of pain played by the strings of loss.",,2018-05-22 20:45:00,stringsofsorrow,twitter,#sorrow #symphonyofloss,18.0,35.0,germany,2018,5,22,20
+438,442,"darkness descends, engulfing the soul in the shadows of despair.",,2016-07-10 18:20:00,soulinshadow,facebook,#darkness #soulengulfed,28.0,55.0,usa,2016,7,10,18
+439,443,"desperation whispers, the silent plea for a glimmer of hope in the abyss.",,2019-04-30 14:00:00,whispereddespair,instagram,#desperation #glimmerofhope,22.0,45.0,france,2019,4,30,14
+440,444,"heart in ruins, the remnants of shattered dreams scattered in the wind.",,2022-01-08 11:30:00,dreamsinwind,twitter,#ruins #shattereddreams,20.0,40.0,brazil,2022,1,8,11
+441,445,"shattered by the echoes of a shattered dream, fragments of hope scattered.",,2017-09-10 19:15:00,dreamechoes,twitter,#desolation #scatteredhope,20.0,40.0,australia,2017,9,10,19
+442,446,"avoiding the thorns of regret, walking barefoot on the path of remorse.",,2022-04-18 11:30:00,remorsewalker,instagram,#regret #pathofremorse,25.0,50.0,canada,2022,4,18,11
+443,447,"in the labyrinth of grief, the walls echo with the footsteps of lost joy.",,2018-12-05 21:45:00,joylabyrinth,facebook,#grief #lostjoyfootsteps,18.0,35.0,usa,2018,12,5,21
+444,448,"a soul adrift in the sea of solitude, waves of loneliness crashing relentlessly.",,2016-06-28 14:20:00,solitudeseas,twitter,#loneliness #crashingwaves,22.0,45.0,uk,2016,6,28,14
+445,449,"the bitterness of betrayal, a taste that lingers, staining the palate of trust.",,2019-10-22 17:00:00,palatestainer,instagram,#bitterness #stainedtrust,15.0,30.0,germany,2019,10,22,17
+446,450,"in the ruins of hope, echoes of shattered dreams whisper tales of loss.",,2021-03-15 22:45:00,hoperuins,facebook,#desolation #whisperedloss,28.0,55.0,brazil,2021,3,15,22
+447,451,"sinking like a stone in the ocean of heartbreak, each ripple a sigh of despair.",,2017-08-10 19:30:00,oceansinker,twitter,#heartbreak #rippleofdespair,22.0,45.0,france,2017,8,10,19
+448,452,"tears, the ink staining the pages of a journal, a testament to silent grief.",,2023-01-28 14:30:00,inkjournalist,instagram,#grief #silenttears,30.0,60.0,india,2023,1,28,14
+449,453,"in the wasteland of lost trust, the echoes of broken promises reverberate.",,2016-12-12 10:00:00,trustwasteland,facebook,#betrayal #reverberatingpromises,25.0,50.0,italy,2016,12,12,10
+450,454,"avoiding the shards of shattered dreams, walking the tightrope of resilience.",,2020-07-18 15:15:00,dreamtightrope,twitter,#resilience #tightropewalk,35.0,70.0,japan,2020,7,18,15
+451,455,"suffocating in the silence of solitude, where echoes of laughter once thrived.",,2022-05-20 20:30:00,echoedlaughter,instagram,#isolation #silentsolitude,30.0,60.0,south africa,2022,5,20,20
+452,456,"haunted by the specter of lost possibilities, a ghost that refuses to fade away.",,2019-11-08 14:45:00,possibilityghost,twitter,#regret #fadingpossibilities,18.0,35.0,spain,2019,11,8,14
+453,457,"in the labyrinth of despair, the echoes of a broken heart reverberate endlessly.",,2017-03-28 22:00:00,endlesslabyrinth,facebook,#despair #endlessreverberation,28.0,55.0,australia,2017,3,28,22
+454,458,"sinking like autumn leaves in the river of sorrow, carried away by the current.",,2020-09-15 18:15:00,riverofsorrow,instagram,#sorrow #autumnleaves,22.0,45.0,canada,2020,9,15,18
+455,459,"in the garden of broken dreams, petals fall, a silent testimony to shattered hopes.",,2018-06-10 13:30:00,dreamgardener,twitter,#desolation #shatteredhopes,20.0,40.0,uk,2018,6,10,13
+456,460,"tears, the currency of grief, spent in the marketplace of lost love and longing.",,2016-12-22 21:45:00,currencyoftears,facebook,#grief #lostlovelonging,25.0,50.0,usa,2016,12,22,21
+457,461,"wandering in the maze of betrayal, the walls closing in with every wrong turn.",,2021-01-05 16:20:00,mazewanderer,instagram,#betrayal #closingwalls,15.0,30.0,germany,2021,1,5,16
+458,462,"a soul weathered by the storm of heartbreak, seeking refuge in the calm after.",,2019-04-18 11:00:00,stormseeker,twitter,#heartbreak #calmafterstorm,22.0,45.0,brazil,2019,4,18,11
+459,463,"in the tapestry of despair, threads of hope unravel, leaving a portrait of sorrow.",,2017-08-28 19:30:00,tapestrysorrow,facebook,#despair #unraveledhope,18.0,35.0,india,2017,8,28,19
+460,464,"like a withered rose in the garden of love, petals fall, a silent surrender to time.",,2023-02-10 14:30:00,witheredrose,instagram,#loss #silentsurrender,28.0,55.0,france,2023,2,10,14
+461,465,"in the void of heartache, echoes of a love song play, each note a pang of longing.",,2022-07-10 22:15:00,lovesongecho,instagram,#heartache #lovesonglonging,30.0,60.0,japan,2022,7,10,22
+462,466,"nostalgia, a bittersweet dance in the moonlit ballroom of cherished memories.",,2019-05-15 21:30:00,moonlitmemories,twitter,#nostalgia #cherishedmemories,18.0,35.0,italy,2019,5,15,21
+463,467,"in the symphony of grief, each tear is a note, composing a melancholic melody.",,2018-11-28 14:00:00,symphonyoftears,facebook,#grief #melancholicmelody,22.0,45.0,germany,2018,11,28,14
+464,468,"betrayal, a venomous serpent slithering through the garden of trust, poisoning roots.",,2021-03-02 17:45:00,venomousgarden,instagram,#betrayal #poisonedtrust,25.0,50.0,canada,2021,3,2,17
+465,469,"sinking in the quicksand of despair, the harder you fight, the deeper you descend.",,2016-10-18 19:30:00,quicksandfighter,twitter,#despair #deepdescent,20.0,40.0,usa,2016,10,18,19
+466,470,"wandering through the cemetery of lost dreams, tombstones marking untold sorrows.",,2020-08-15 12:30:00,dreamcemetery,facebook,#desolation #untoldsorrows,28.0,55.0,france,2020,8,15,12
+467,471,"swept away by the river of regret, the currents of the past refusing to release.",,2017-04-28 16:20:00,regretriver,instagram,#regret #pastcurrents,18.0,35.0,uk,2017,4,28,16
+468,472,"whispers of lost love linger in the attic of the heart, forgotten but not erased.",,2019-09-10 21:00:00,heartattic,twitter,#loss #forgottenlove,22.0,45.0,australia,2019,9,10,21
+469,473,"in the gallery of broken promises, each shattered vow framed, a painful exhibition.",,2022-01-28 13:45:00,promisegallery,facebook,#betrayal #shatteredvows,15.0,30.0,brazil,2022,1,28,13
+470,474,"the echoes of solitude, a silent conversation between a soul and its shadows.",,2016-06-15 22:30:00,echoedconversation,instagram,#solitude #shadowconversation,30.0,60.0,spain,2016,6,15,22
+471,475,"dancing on sunshine, each step a celebration of the joy found in simple moments.",,2021-08-20 15:45:00,sunshinedancer,instagram,#joy #simplemoments,40.0,80.0,usa,2021,8,20,15
+472,476,"laughter echoes in the air, a chorus of happiness that lifts the spirit higher.",,2018-04-12 18:30:00,echoedlaughter,twitter,#happiness #spiritlifter,35.0,70.0,canada,2018,4,12,18
+473,477,"in the garden of contentment, each bloom whispers tales of inner peace and joy.",,2022-02-15 12:20:00,gardenofjoy,facebook,#contentment #innerpeace,25.0,50.0,uk,2022,2,15,12
+474,478,"chasing dreams under the vibrant sky, a journey fueled by hope and enthusiasm.",,2019-10-28 14:15:00,dreamchaser,instagram,#enthusiasm #hopefuljourney,30.0,60.0,australia,2019,10,28,14
+475,479,"serenading the stars with a heart full of gratitude, a melody of thankfulness.",,2017-12-22 21:00:00,starserenader,twitter,#gratitude #thankfulmelody,22.0,45.0,india,2017,12,22,21
+476,480,"basking in the glow of accomplishment, each milestone a stepping stone to happiness.",,2020-06-10 17:30:00,glowachiever,facebook,#accomplishment #happinessmilestone,28.0,55.0,germany,2020,6,10,17
+477,481,"in the dance of positivity, every step is a rhythm, uplifting the soul in harmony.",,2016-09-18 19:45:00,danceharmony,instagram,#positivity #soulupliftment,18.0,35.0,france,2016,9,18,19
+478,482,"overflowing with joy, a cup of laughter shared with friends, a moment cherished.",,2023-03-10 14:30:00,laughtercup,twitter,#joy #cherishedmoment,20.0,40.0,japan,2023,3,10,14
+479,483,"draped in the warmth of kindness, a quilt of compassion stitched with love.",,2019-05-05 12:15:00,quiltedcompassion,facebook,#kindness #lovestitches,25.0,50.0,brazil,2019,5,5,12
+480,484,"in the garden of friendships, each bloom a testament to the beauty of camaraderie.",,2018-08-28 16:00:00,friendshipgarden,instagram,#friendship #camaraderieblooms,30.0,60.0,south africa,2018,8,28,16
+481,485,"in the embrace of love, each heartbeat is a melody, dancing to the rhythm of affection.",,2022-11-15 20:45:00,melodyoflove,twitter,#love #rhythmofaffection,35.0,70.0,usa,2022,11,15,20
+482,486,"surrounded by the colors of joy, a canvas painted with laughter and endless smiles.",,2019-07-02 17:00:00,colorfullaughter,instagram,#joy #endlesssmiles,40.0,80.0,canada,2019,7,2,17
+483,487,"in the symphony of excitement, each note is a burst of energy, igniting the soul with fervor.",,2021-04-18 14:20:00,symphonyfervor,facebook,#excitement #ignitedsoul,30.0,60.0,uk,2021,4,18,14
+484,488,"a surprise gift, wrapped in anticipation, unfolds a moment of delight and wonder.",,2023-02-05 19:30:00,wrappeddelight,twitter,#surprise #wonderfulmoment,25.0,50.0,australia,2023,2,5,19
+485,489,"lost in the maze of curiosity, each twist and turn unveils the treasures of discovery.",,2018-09-22 12:45:00,mazediscovery,instagram,#curiosity #treasuresofdiscovery,22.0,45.0,india,2018,9,22,12
+486,490,"floating on clouds of gratitude, each raindrop a blessing, a shower of thankfulness.",,2016-12-10 21:15:00,cloudsofblessings,facebook,#gratitude #showerofthankfulness,28.0,55.0,germany,2016,12,10,21
+487,491,"like a comet of inspiration, streaking through the sky of creativity, leaving trails of brilliance.",,2020-05-28 16:00:00,cometcreativity,twitter,#inspiration #brillianttrails,18.0,35.0,france,2020,5,28,16
+488,492,"in the celebration of success, fireworks of accomplishment light up the night sky of triumph.",,2017-11-15 22:30:00,fireworkstriumph,instagram,#success #nightskytriumph,22.0,45.0,japan,2017,11,15,22
+489,493,"a symphony of laughter, each note a key to unlocking the door of boundless happiness.",,2021-08-02 19:00:00,laughtersymphony,facebook,#happiness #boundlesslaughter,30.0,60.0,brazil,2021,8,2,19
+490,494,"in the carnival of emotions, the rollercoaster of thrill sends the heart on a wild ride.",,2019-03-28 15:30:00,emotioncarnival,instagram,#thrill #wildheartride,35.0,70.0,south africa,2019,3,28,15
+491,495,"standing before the grandeur of the eiffel tower, a moment to reflect on the beauty of parisian dreams.",,2018-05-12 17:30:00,parisdreamer,twitter,#reflection #parisiandreams,28.0,55.0,france,2018,5,12,17
+492,496,"lost in the enchantment of disneyland, each ride a journey into the realm of childhood fantasies.",,2022-09-28 15:45:00,disneylandexplorer,instagram,#enchantment #childhoodfantasies,30.0,60.0,usa,2022,9,28,15
+493,497,"exploring the wonders of ferrari world, the roar of engines creating a symphony of speed.",,2019-11-10 14:00:00,ferrarispeedster,facebook,#excitement #symphonyofspeed,22.0,45.0,italy,2019,11,10,14
+494,498,"amidst the tulip fields of keukenhof, a tapestry of colors that paints the soul with springtime joy.",,2021-04-02 18:20:00,keukenhofadventurer,instagram,#joy #springtimecolors,35.0,70.0,netherlands,2021,4,2,18
+495,499,"wandering through the historical streets of kyoto, each step a journey into the heart of japan's traditions.",,2017-08-22 21:30:00,kyotoadventurer,twitter,#exploration #japanesetraditions,18.0,35.0,japan,2017,8,22,21
+496,500,"in the embrace of the grand canyon, nature's masterpiece, a moment to marvel at earth's grandeur.",,2020-06-15 16:45:00,canyonmarveler,instagram,#awe #earthsgrandeur,25.0,50.0,usa,2020,6,15,16
+497,501,"journeying through the serenity of santorini, where each sunset paints the sky with hues of tranquility.",,2016-09-10 19:15:00,santorinitraveler,facebook,#serenity #sunsethues,22.0,45.0,greece,2016,9,10,19
+498,502,"amazed by the architectural marvels of petra, each stone telling tales of an ancient civilization.",,2023-01-28 13:00:00,petraexplorer,twitter,#amazement #ancienttales,30.0,60.0,jordan,2023,1,28,13
+499,503,"embarking on a gondola ride in venice, each canal reflecting the romance of this timeless city.",,2019-04-18 16:30:00,veniceromantic,instagram,#romance #timelesscity,20.0,40.0,italy,2019,4,18,16
+500,504,"at the summit of machu picchu, a breathtaking panorama that whispers the secrets of ancient civilizations.",,2017-11-05 22:00:00,machupicchuadventurer,facebook,#awe #ancientcivilizations,28.0,55.0,peru,2017,11,5,22
+501,505,"in the heart of new york city, times square dazzles with lights, a vibrant spectacle of urban energy.",,2022-07-20 21:45:00,timessquareexplorer,instagram,#excitement #urbanenergy,35.0,70.0,usa,2022,7,20,21
+502,506,"captivated by the historical charm of the colosseum, each stone echoing tales of gladiator valor.",,2018-03-15 17:30:00,colosseumadventurer,twitter,#captivation #gladiatortales,25.0,50.0,italy,2018,3,15,17
+503,507,"sailing the azure waters of the maldives, each wave a whisper of serenity in paradise.",,2019-10-28 14:15:00,maldivessailor,facebook,#serenity #paradisewhispers,22.0,45.0,maldives,2019,10,28,14
+504,508,"in the midst of the amazon rainforest, a symphony of wildlife creates an orchestra of nature's wonders.",,2021-06-10 16:00:00,amazonexplorer,instagram,#wonder #natureorchestra,30.0,60.0,brazil,2021,6,10,16
+505,509,"walking the great wall of china, each step a testament to ancient engineering marvels.",,2017-08-18 19:30:00,greatwallwalker,twitter,#awe #engineeringmarvels,18.0,35.0,china,2017,8,18,19
+506,510,"at the summit of mount fuji, a breathtaking sunrise that paints the sky with hues of accomplishment.",,2020-04-15 05:30:00,fujisummitachiever,facebook,#accomplishment #sunrisehues,28.0,55.0,japan,2020,4,15,5
+507,511,"exploring the ancient ruins of angkor wat, each stone whispering stories of khmer civilization.",,2016-11-22 13:00:00,angkorwatadventurer,instagram,#exploration #khmerstories,20.0,40.0,cambodia,2016,11,22,13
+508,512,"skiing down the slopes of the swiss alps, each turn a dance with the majesty of snow-capped peaks.",,2019-01-10 14:45:00,alpsskiadventurer,twitter,#adventure #snowpeakdance,22.0,45.0,switzerland,2019,1,10,14
+509,513,"in the tranquility of kyoto's bamboo forest, whispers of ancient zen wisdom echo through the groves.",,2023-02-28 16:20:00,kyotobambooseeker,facebook,#tranquility #zenwisdom,25.0,50.0,japan,2023,2,28,16
+510,514,"cruising the fjords of norway, each icy landscape a breathtaking masterpiece of nature's grandeur.",,2018-05-28 18:30:00,norwayfjordexplorer,instagram,#grandeur #icymasterpiece,22.0,45.0,norway,2018,5,28,18
+511,515,"at the front row of adele's concert, each note of 'someone like you' resonates with soul-stirring emotion.",,2022-09-15 20:00:00,adeleconcertgoer,instagram,#emotion #adeleconcert,40.0,80.0,usa,2022,9,15,20
+512,516,"dancing under the stars at beyoncé's live show, feeling the power of 'single ladies' in every move.",,2019-07-28 21:30:00,beyoncedancer,twitter,#energy #beyonceconcert,35.0,70.0,usa,2019,7,28,21
+513,517,"in the crowd of a taylor swift concert, the lyrics of 'love story' create an enchanting fairy tale.",,2021-05-10 19:45:00,swiftiedreamer,facebook,#enchantment #taylorswift,30.0,60.0,usa,2021,5,10,19
+514,518,"rocking out to the guitar solos at a queen tribute concert, a journey back in time with freddie's spirit.",,2018-12-02 22:15:00,queentributefan,instagram,#nostalgia #queentribute,22.0,45.0,uk,2018,12,2,22
+515,519,"swaying to ed sheeran's acoustic melodies, a serene evening filled with 'perfect' moments.",,2020-08-18 19:00:00,sheeranmelodylover,twitter,#serenity #edsheeranconcert,18.0,35.0,uk,2020,8,18,19
+516,520,"immersed in the pulsating beats of a bruno mars concert, where 'uptown funk' becomes a city of joy.",,2017-03-28 20:30:00,marsjoyexplorer,facebook,#joy #brunomars,28.0,55.0,usa,2017,3,28,20
+517,521,"at a michael jackson tribute show, moonwalking through the hits, a celebration of the king of pop.",,2022-01-15 21:15:00,mjtributedancer,instagram,#celebration #mjtribute,25.0,50.0,usa,2022,1,15,21
+518,522,"swinging to the rhythms of a frank sinatra tribute, feeling the timeless charm of 'fly me to the moon'.",,2019-06-10 18:45:00,sinatracharmlistener,twitter,#charm #sinatratribute,22.0,45.0,usa,2019,6,10,18
+519,523,"in the mosh pit of a metallica concert, the thunderous chords create a symphony of headbanging ecstasy.",,2023-03-20 22:30:00,metallicamoshwarrior,facebook,#ecstasy #metallicaconcert,35.0,70.0,usa,2023,3,20,22
+520,524,"experiencing the magic of a coldplay concert, where 'fix you' becomes a beacon of hope in the night.",,2016-11-28 19:00:00,coldplayhopeseeker,instagram,#hope #coldplaymagic,30.0,60.0,uk,2016,11,28,19
+521,525,"at a justin bieber concert, the infectious beats of 'baby' create a dance floor of unbridled enthusiasm.",,2018-08-05 20:00:00,bieberdanceenthusiast,instagram,#enthusiasm #justinbieber,40.0,80.0,canada,2018,8,5,20
+522,526,"in the spotlight at a lady gaga show, each costume change is a metamorphosis of creativity and artistry.",,2021-04-15 21:30:00,gagaartisticchameleon,twitter,#creativity #ladygaga,35.0,70.0,usa,2021,4,15,21
+523,527,"immersed in the soulful melodies of adele, tears flow freely, moved by the emotion of 'hello'.",,2019-11-28 19:45:00,adelemelodytearjerker,facebook,#emotion #adelemelodies,30.0,60.0,uk,2019,11,28,19
+524,528,"drenched in confetti at a katy perry concert, a kaleidoscope of colors igniting the night sky.",,2020-06-22 22:00:00,katyperrycolorexplosion,instagram,#colorful #katyperry,22.0,45.0,usa,2020,6,22,22
+525,529,"in the audience of a jay-z performance, the lyrics of 'empire state of mind' become an anthem of pride.",,2017-09-10 20:15:00,jayzempirelistener,twitter,#pride #jayzanthem,18.0,35.0,usa,2017,9,10,20
+526,530,"dancing to shakira's rhythmic beats, hips swaying to the hypnotic charm of 'hips don't lie'.",,2022-02-28 21:15:00,shakirahipsdancer,facebook,#hypnotic #shakirarhythms,28.0,55.0,colombia,2022,2,28,21
+527,531,"at a u2 concert, the anthemic chords of 'with or without you' create a timeless moment of connection.",,2016-05-15 19:30:00,u2connectionseeker,instagram,#connection #u2anthem,25.0,50.0,ireland,2016,5,15,19
+528,532,"rocking out at a guns n' roses show, the iconic riffs of 'sweet child o' mine' echoing in the night.",,2018-12-10 22:30:00,gunsnrosesriffrockstar,twitter,#iconic #gnrconcert,22.0,45.0,usa,2018,12,10,22
+529,533,"in the crowd of an ariana grande concert, the high notes of 'into you' create a euphoric symphony.",,2023-01-22 20:00:00,arianaeuphoriachaser,facebook,#euphoria #arianagrande,35.0,70.0,usa,2023,1,22,20
+530,534,"swaying to the reggae vibes of bob marley's tribute concert, each chord a journey to jamaica's soul.",,2020-03-05 18:45:00,marleyreggaetraveler,instagram,#journey #bobmarleytribute,30.0,60.0,jamaica,2020,3,5,18
+531,535,"captivated by the spellbinding plot twists, the audience applauds, experiencing a rollercoaster of emotions at the movie premiere.",,2018-10-12 20:00:00,movieenthusiastpremiereattendee,twitter,#excitement #moviepremierethrills,40.0,80.0,usa,2018,10,12,20
+532,536,"as the credits roll, a profound sense of nostalgia washes over, reminiscent of cherished moments in classic films.",,2019-06-25 22:15:00,filmlovernostalgiaseeker,instagram,#nostalgia #classicfilmmoments,35.0,70.0,uk,2019,6,25,22
+533,537,"streaming the latest web series, the viewer is engrossed in the characters' journey, feeling a sense of connection and empathy.",,2020-07-08 19:30:00,webseriesviewercharacterconnection,facebook,#engagement #webseriesjourney,30.0,60.0,canada,2020,7,8,19
+534,538,"at the film festival, the indie filmmaker's creation receives a standing ovation, evoking pride and a sense of accomplishment.",,2017-09-18 21:45:00,indiefilmmakerfestivalsuccess,twitter,#pride #indiefilmsuccess,22.0,45.0,australia,2017,9,18,21
+535,539,"watching a heartwarming family drama, tears flow freely as the characters overcome challenges, leaving the viewer with a warm glow.",,2021-01-15 18:00:00,dramaenthusiastheartwarmingmoments,instagram,#touched #familydramamoments,28.0,55.0,india,2021,1,15,18
+536,540,"at the oscars, the actor graciously accepts an award, radiating joy and gratitude for the recognition of their outstanding performance.",,2016-02-28 20:30:00,awardwinningactoroscarsrecipient,facebook,#gratitude #oscarwinningmoment,18.0,35.0,usa,2016,2,28,20
+537,541,"discovering a hidden gem in the world of documentaries, the viewer is enlightened and inspired, feeling a renewed sense of curiosity.",,2022-04-20 17:30:00,documentaryenthusiasthiddengemfinder,twitter,#inspiration #hiddengemdiscovery,22.0,45.0,france,2022,4,20,17
+538,542,"as the movie credits roll, the viewer experiences a mix of awe and contemplation, pondering the deeper meanings woven into the storyline.",,2019-11-05 21:15:00,filmbuffcontemplativeviewer,instagram,#contemplation #deepmeanings,28.0,55.0,germany,2019,11,5,21
+539,543,"binge-watching a thrilling crime series, the suspense keeps the viewer on the edge of their seat, creating a rush of adrenaline.",,2015-07-12 22:00:00,crimeseriesenthusiastthrillseeker,facebook,#suspense #crimeseriesthrills,35.0,70.0,japan,2015,7,12,22
+540,544,"as the closing scene unfolds, a sense of satisfaction washes over, completing the cinematic journey with a profound and fulfilling ending.",,2020-09-10 19:45:00,filmcriticsatisfactionseeker,twitter,#satisfaction #fulfillingending,22.0,45.0,brazil,2020,9,10,19
+541,545,"celebrating a historic victory in the world cup, the nation erupts in joy, united by the triumph of their football team.",,2018-07-15 21:30:00,footballfanworldcupcelebration,instagram,#joy #worldcuptriumph,40.0,80.0,brazil,2018,7,15,21
+542,546,"at the olympics, the athlete's perseverance shines through, earning a gold medal and inspiring a generation with their remarkable achievement.",,2020-08-08 19:45:00,olympicsenthusiastgoldmedalwinner,twitter,#inspiration #olympicachievement,35.0,70.0,usa,2020,8,8,19
+543,547,"in the cricket championship, a nail-biting finish leaves fans on the edge of their seats, experiencing a rollercoaster of emotions.",,2019-06-25 22:15:00,cricketfanchampionshipthrills,facebook,#excitement #cricketchampionship,30.0,60.0,india,2019,6,25,22
+544,548,"witnessing a record-breaking marathon, spectators are filled with awe and admiration for the endurance and dedication of the runners.",,2021-11-07 17:30:00,marathonspectatorrecordbreaking,instagram,#admiration #marathonrecords,22.0,45.0,kenya,2021,11,7,17
+545,549,"in the tennis grand slam, a fierce rivalry unfolds, captivating fans with a display of skill and sportsmanship on the world stage.",,2017-09-10 20:15:00,tennisenthusiastgrandslamdrama,twitter,#captivation #tennisrivalry,28.0,55.0,uk,2017,9,10,20
+546,550,"cheering for the underdog in the basketball finals, the crowd erupts in applause as the team defies odds to claim the championship title.",,2022-06-20 21:00:00,basketballfanunderdogtriumph,facebook,#triumph #basketballfinals,18.0,35.0,usa,2022,6,20,21
+547,551,"at the golf tournament, the golfer's precision and focus lead to a stunning victory, leaving spectators in awe of their exceptional skill.",,2016-04-10 18:30:00,golfenthusiastprecisionvictory,instagram,#awe #golfvictory,22.0,45.0,scotland,2016,4,10,18
+548,552,"experiencing the thrill of a high-speed formula 1 race, fans are on the edge of their seats as drivers compete for the championship.",,2019-11-24 19:45:00,f1fanhighspeedraceexcitement,twitter,#thrill #formula1championship,28.0,55.0,germany,2019,11,24,19
+549,553,"in the cycling world championship, the climber conquers challenging terrains, symbolizing determination and achievement against all odds.",,2015-09-28 22:30:00,cyclingenthusiastworldchampion,facebook,#determination #cyclingchampion,35.0,70.0,italy,2015,9,28,22
+550,554,"witnessing a heartwarming comeback in the hockey finals, fans share tears of joy as the team secures a historic victory after adversity.",,2020-12-12 20:00:00,hockeyfancomebackvictory,instagram,#heartwarming #hockeyfinalscomeback,22.0,45.0,canada,2020,12,12,20
+551,555,"after a series of defeats, the soccer team faces disappointment, struggling to find the silver lining in a challenging season.",,2019-11-02 18:45:00,soccerfanteamdefeats,twitter,#disappointment #soccerdefeats,40.0,80.0,brazil,2019,11,2,18
+552,556,"in the tennis tournament, a highly anticipated player experiences a setback, leaving fans in shock and questioning the unforeseen turn of events.",,2018-07-10 21:15:00,tennisenthusiastunexpectedsetback,instagram,#frustration #tennissetback,35.0,70.0,usa,2018,7,10,21
+553,557,"facing a defeat in the championship, the boxer reflects on the challenges, vowing to return stronger and more determined in the next bout.",,2020-09-18 19:30:00,boxingfanchampionshipdefeat,facebook,#reflection #boxingdefeat,30.0,60.0,uk,2020,9,18,19
+554,558,"in the midst of a cycling race, a tire blowout leads to frustration for the cyclist, who valiantly tries to overcome the unexpected obstacle.",,2017-05-15 22:00:00,cyclingenthusiasttireblowout,twitter,#obstacle #cyclingfrustration,22.0,45.0,france,2017,5,15,22
+555,559,"the gymnast's unexpected fall during a routine sparks a wave of sympathy from the audience, highlighting the vulnerability of sports.",,2021-04-05 20:15:00,gymnasticsfanroutinefall,instagram,#sympathy #gymnasticsfall,28.0,55.0,japan,2021,4,5,20
+556,560,"in the golf tournament, a missed crucial putt results in defeat, causing the golfer to reflect on the pressure of high-stakes competition.",,2016-08-20 18:30:00,golfenthusiastmissedputt,facebook,#pressure #golfdefeat,18.0,35.0,usa,2016,8,20,18
+557,561,"experiencing a series of losses in the basketball season, the team grapples with frustration, determined to turn the tide with renewed effort.",,2019-02-12 19:45:00,basketballfanteamlosses,twitter,#renewedeffort #basketballstruggles,22.0,45.0,canada,2019,2,12,19
+558,562,"despite meticulous training, the swimmer faces disappointment as a split-second miscalculation costs them the lead in a crucial race.",,2015-06-28 20:00:00,swimmingenthusiastracesetback,instagram,#miscalculation #swimmingdisappointment,28.0,55.0,australia,2015,6,28,20
+559,563,"the weightlifter's failed attempt at a personal record results in frustration, highlighting the challenging nature of pushing physical limits.",,2022-01-08 21:30:00,weightliftingfanfailedrecord,facebook,#challenge #weightliftingfailure,35.0,70.0,germany,2022,1,8,21
+560,564,"in the midst of a soccer match, an unexpected own goal creates a moment of despair for the player, as teammates console and encourage them.",,2018-12-15 20:15:00,soccerplayerowngoalmoment,twitter,#despair #owngoal,22.0,45.0,spain,2018,12,15,20
+561,565,"in the serene beauty of a sunset, nature unfolds a canvas of colors, evoking a sense of tranquility and wonder.",,2021-07-10 19:00:00,natureenthusiastsunsetwonder,instagram,#tranquility #sunsetbeauty,40.0,80.0,canada,2021,7,10,19
+562,566,"embarking on a spontaneous road trip, the traveler discovers hidden gems, creating memories that will be cherished for a lifetime.",,2019-09-28 20:30:00,travelenthusiastroadtripdiscovery,twitter,#adventure #roadtripmemories,35.0,70.0,usa,2019,9,28,20
+563,567,"amidst the bustling city, a quiet café becomes a sanctuary for reflection, where a cup of coffee brings solace to the wandering mind.",,2022-03-15 18:45:00,urbanexplorercafesolitude,facebook,#solace #cafereflection,30.0,60.0,france,2022,3,15,18
+564,568,"exploring the vibrant street art of a cultural neighborhood, each mural tells a story, infusing the city with creativity and expression.",,2017-11-05 21:15:00,artenthusiaststreetartexploration,instagram,#creativity #streetartvibes,22.0,45.0,brazil,2017,11,5,21
+565,569,"in the world of science, a breakthrough discovery unfolds, pushing the boundaries of knowledge and opening new frontiers of exploration.",,2020-05-20 16:30:00,scienceenthusiastdiscoverymoment,twitter,#breakthrough #scientificdiscovery,28.0,55.0,germany,2020,5,20,16
+566,570,"connecting with the melody of a live orchestra, the music enthusiast experiences a symphony that resonates deep within the soul.",,2016-08-22 19:45:00,musicloverliveorchestraexperience,facebook,#harmony #orchestramelody,18.0,35.0,uk,2016,8,22,19
+567,571,"embracing the aroma of freshly baked bread, the home chef finds joy in the art of baking, creating delicious memories for loved ones.",,2023-04-10 17:15:00,homebakerdeliciousmemories,instagram,#joyinbaking #homemadedelights,22.0,45.0,india,2023,4,10,17
+568,572,"wandering through a historical museum, the history enthusiast becomes immersed in the tales of the past, envisioning bygone eras.",,2015-12-18 18:00:00,historybuffmuseumexploration,twitter,#envisioninghistory #museumtales,28.0,55.0,italy,2015,12,18,18
+569,573,"in the realm of literature, a captivating novel transports the reader to distant lands, weaving a tapestry of imagination and escape.",,2021-10-08 20:30:00,bookwormcaptivatingnovelescape,facebook,#imagination #literaryescape,35.0,70.0,japan,2021,10,8,20
+570,574,"capturing the essence of a bustling market, the photographer freezes moments in time, each frame telling a unique and vibrant story.",,2019-03-22 21:45:00,photographyenthusiastmarketmoments,instagram,#vibrancy #marketstories,22.0,45.0,australia,2019,3,22,21
+571,575,"underneath the city lights, the dancer expresses emotions through graceful movements, creating a mesmerizing performance under the night sky.",,2018-06-15 22:00:00,danceenthusiastcitynightperformance,twitter,#mesmerizing #nightdanceperformance,40.0,80.0,usa,2018,6,15,22
+572,576,"in the heart of a bustling market, the street food connoisseur indulges in a culinary adventure, savoring diverse flavors and aromas.",,2019-08-28 19:30:00,foodiemarketstreetfoodexploration,instagram,#culinaryadventure #streetfooddelights,35.0,70.0,thailand,2019,8,28,19
+573,577,"as the first snowflake descends, the winter enthusiast eagerly prepares for a season of frosty delights, anticipating the magic of snow-covered landscapes.",,2022-12-01 17:45:00,snowloverwinterenthusiast,facebook,#wintermagic #snowylandscapes,30.0,60.0,canada,2022,12,1,17
+574,578,"amidst the pages of a captivating mystery novel, the reader unravels clues and secrets, experiencing a thrilling journey of suspense and revelation.",,2017-04-10 21:15:00,mysterybookwormsuspensefulread,twitter,#thrillingjourney #mysterynovel,22.0,45.0,uk,2017,4,10,21
+575,579,"surrounded by the vibrant colors of a flower garden, the gardener nurtures blossoms, finding joy in the beauty of nature's ever-changing canvas.",,2020-05-15 18:30:00,gardeningenthusiastflowergarden,instagram,#naturesbeauty #floraljoy,28.0,55.0,australia,2020,5,15,18
+576,580,"at the astronomy observatory, the stargazer marvels at the vastness of the cosmos, contemplating the mysteries hidden within the celestial expanse.",,2016-09-22 20:00:00,astronomyenthusiaststargazing,facebook,#celestialwonder #stargazing,18.0,35.0,usa,2016,9,22,20
+577,581,"engulfed in the aroma of freshly brewed coffee, the writer finds inspiration in every sip, embarking on a journey of creativity and prose.",,2023-02-12 19:45:00,coffeeloverwritersretreat,twitter,#creativeinspiration #coffeejourney,22.0,45.0,france,2023,2,12,19
+578,582,"in the realm of fashion, the designer unveils a collection that tells a story, blending innovation and tradition on the runway of creativity.",,2015-11-10 21:00:00,fashionenthusiastdesignershowcase,instagram,#runwaycreativity #fashioninnovation,28.0,55.0,italy,2015,11,10,21
+579,583,"as the waves crash against the shore, the surfer embraces the thrill of riding the ocean's energy, capturing the essence of freedom in each wave.",,2021-07-20 18:15:00,surfingenthusiastwaverider,facebook,#oceansfreedom #surfingthrills,22.0,45.0,brazil,2021,7,20,18
+580,584,"exploring the historical architecture of an ancient city, the traveler is transported to a bygone era, where each monument whispers tales of the past.",,2019-04-18 20:30:00,historyexplorerancientcitytour,twitter,#whispersofthepast #historicaltour,35.0,70.0,greece,2019,4,18,20
+581,585,successfully avoided eye contact with my crush in the hallway. mission accomplished. #teencrush #stealthmode,,2023-05-20 19:45:00,crushavoider,twitter,#crushstruggles #avoidingeyecontact,15.0,30.0,usa,2023,5,20,19
+582,586,ran out of snacks during a movie marathon. crisis level: emergency! #movienightstruggles #teenproblems,,2023-05-21 21:00:00,moviebuff,instagram,#snackcrisis #teenlife,18.0,35.0,canada,2023,5,21,21
+583,587,spent an hour choosing the perfect filter for a selfie. the struggle for that instagram aesthetic is real. #selfiequeen #teenvibes,,2023-05-22 14:30:00,selfieaddict,facebook,#selfiestruggle #teenconfessions,22.0,45.0,uk,2023,5,22,14
+584,588,lost my headphones again. how do they vanish into thin air? #headphonemystery #teenlife,,2023-05-23 16:45:00,audioexplorer,twitter,#teenproblems #lostheadphones,20.0,40.0,usa,2023,5,23,16
+585,589,decided to study for exams but ended up making memes about studying instead. procrastination level: expert. #procrastinationnation #teenconfessions,,2023-05-24 13:15:00,memecreator,instagram,#studyingmemes #teenlife,25.0,50.0,canada,2023,5,24,13
+586,590,"got dressed for the day, then remembered it's saturday. oops. #weekendvibes #teenstruggles",,2023-05-25 19:00:00,fashionblunder,facebook,#weekendoops #teenfashion,20.0,40.0,usa,2023,5,25,19
+587,591,survived a group project without any drama. miracles do happen. #groupprojectsuccess #teenachievements,,2023-05-26 14:20:00,groupgenius,twitter,#teensuccess #projectmiracle,28.0,55.0,uk,2023,5,26,14
+588,592,"entered the kitchen with the intention to cook. left with a bag of chips. cooking is overrated, anyway. #masterchefintraining #teenhumor",,2023-05-27 21:15:00,chipexplorer,instagram,#teenchef #cookingfail,22.0,45.0,canada,2023,5,27,21
+589,593,"staring at the clock in class, waiting for the bell to ring like it's the most exciting event of the day. #classcountdown #teenlife",,2023-05-28 12:00:00,excitementseeker,facebook,#classevent #teenexcitement,18.0,35.0,usa,2023,5,28,12
+590,594,"discovered a new book series and spent the whole night reading. who needs sleep, anyway? #bookwormlife #latenightreading",,2023-05-29 23:30:00,nightreader,twitter,#bookdiscoveries #teenreading,30.0,60.0,uk,2023,5,29,23
+591,595,"bought a new video game, played for hours, forgot to eat. the ultimate gaming session. #gamerlife #nofoodgaming",,2023-05-30 20:45:00,gamingenthusiast,instagram,#gameon #teengamer,22.0,45.0,usa,2023,5,30,20
+592,596,spent the day binge-watching a new series. productivity level: zero. #lazyday #tvseriesmarathon,,2023-05-31 15:30:00,lazywatcher,facebook,#bingewatchday #teenlife,35.0,70.0,canada,2023,5,31,15
+593,597,caught up on the latest fashion trends and now planning a shopping spree. #fashionista #trendyteen,,2023-06-01 18:00:00,trendexplorer,twitter,#fashiongoals #teenstyle,20.0,40.0,usa,2023,6,1,18
+594,598,decided to learn a new instrument. day one: still trying to figure out how to hold it. #musicnovice #learningjourney,,2023-06-02 14:30:00,musicalexplorer,instagram,#instrumentlearning #teenmusic,28.0,55.0,uk,2023,6,2,14
+595,599,spent hours creating the perfect playlist for every mood. music is my therapy. #playlistmaker #teenmusiclover,,2023-06-03 21:15:00,musicaficionado,facebook,#musictherapy #teenplaylist,22.0,45.0,canada,2023,6,3,21
+596,600,successfully cooked a gourmet meal for the family. chef skills unlocked! #chefmode #teenchef,,2023-06-04 19:30:00,homechef,twitter,#cookingsuccess #teencook,25.0,50.0,usa,2023,6,4,19
+597,601,spontaneously booked a weekend getaway. adventure awaits! #travelbug #weekendescape,,2023-06-05 10:00:00,adventureseeker,instagram,#getawaygoals #teentravel,18.0,35.0,uk,2023,6,5,10
+598,602,attended a concert and danced the night away. music is the heartbeat of life. #concertvibes #danceallnight,,2023-06-06 22:30:00,danceenthusiast,facebook,#musicmagic #teenconcert,28.0,55.0,canada,2023,6,6,22
+599,603,rediscovered childhood cartoons and had a nostalgia-filled marathon. #cartoonnostalgia #teenmemories,,2023-06-07 12:45:00,nostalgiaexplorer,twitter,#childhoodmemories #teencartoons,22.0,45.0,usa,2023,6,7,12
+600,604,embarked on a diy home decor project. let's hope it turns out better than last time. #diyadventure #teenhomedecor,,2023-06-08 16:00:00,homedecorator,instagram,#diygoals #teencreative,35.0,70.0,uk,2023,6,8,16
+601,605,"spent the afternoon at a museum, pretending to be cultured. art enthusiast in the making. #museumday #teenartlover",,2023-06-09 14:00:00,artexplorer,facebook,#culturalday #teencuriosity,20.0,40.0,usa,2023,6,9,14
+602,606,started a blog about random thoughts and musings. blogging is the new diary. #bloggerlife #teenblogger,,2023-06-10 17:30:00,thoughtfulblogger,twitter,#bloggingjourney #teenthoughts,30.0,60.0,canada,2023,6,10,17
+603,607,relishing a peaceful afternoon with a classic novel. quiet moments are the best moments. #booklover #peacefulafternoon,,2023-06-11 15:30:00,novelenthusiast,instagram,#quietmoments #bookishescape,35.0,70.0,usa,2023,6,11,15
+604,608,"reflecting on a lifetime of memories, each wrinkle tells a story. embracing the beauty of aging. #lifereflections #beautyinaging",,2023-06-12 18:00:00,wisesoul,twitter,#aginggracefully #memories,28.0,55.0,uk,2023,6,12,18
+605,609,exploring the world of digital art. it's never too late to discover new passions. #digitalartistry #latebloomer,,2023-06-13 14:45:00,artadventurer,facebook,#artdiscovery #seniorartist,22.0,45.0,canada,2023,6,13,14
+606,610,savoring the flavors of a home-cooked meal. simple joys are the heart of happiness. #homecooking #simplejoys,,2023-06-14 19:30:00,homechefsenior,instagram,#happinessinfood #seniorlife,25.0,50.0,usa,2023,6,14,19
+607,611,embarking on a journey of learning a new language. the mind stays young with every new word. #languagelearning #nevertoolate,,2023-06-15 12:15:00,linguisticexplorer,twitter,#mindenrichment #seniorlearning,30.0,60.0,uk,2023,6,15,12
+608,612,"attended a classical music concert, feeling the timeless melodies resonate. music transcends generations. #classicalmusic #timelessmelodies",,2023-06-16 21:45:00,musicconnoisseur,facebook,#musiclover #seniorconcert,18.0,35.0,canada,2023,6,16,21
+609,613,capturing the beauty of nature through photography. every snapshot is a treasure. #naturephotography #seniorphotographer,,2023-06-17 15:00:00,photographysenior,instagram,#naturecapture #seniormoments,35.0,70.0,usa,2023,6,17,15
+610,614,"reconnecting with old friends over a cup of tea. friendship, the true essence of companionship. #oldfriends #companionship",,2023-06-18 11:30:00,teatimesenior,twitter,#friendshipgoals #seniorbonding,28.0,55.0,uk,2023,6,18,11
+611,615,"embarked on a road trip to revisit cherished places from the past. nostalgia, the ultimate travel companion. #roadtrip #nostalgiatour",,2023-06-19 16:30:00,roadtripsenior,facebook,#cherishedplaces #seniortravel,22.0,45.0,canada,2023,6,19,16
+612,616,"joined a community choir, harmonizing with fellow voices. music creates bonds that withstand time. #communitychoir #harmonyinaging",,2023-06-20 14:20:00,choirenthusiast,instagram,#musicharmony #seniorvoices,20.0,40.0,usa,2023,6,20,14
+613,617,"exploring the art of meditation, finding tranquility in the stillness of the mind. #meditationjourney #tranquilmind",,2023-06-21 19:00:00,meditationsenior,twitter,#mindfulliving #seniorcalm,18.0,35.0,uk,2023,6,21,19
+614,618,"taking a stroll in the garden, appreciating the beauty of blooming flowers. nature's wonders never cease. #gardenwalk #floralbeauty",,2023-06-22 13:45:00,gardenenthusiast,facebook,#naturewonders #seniorgarden,25.0,50.0,usa,2023,6,22,13
+615,619,"sipping on a favorite vintage wine, each sip telling a story of the years gone by. cheers to a life well-lived. #winelover #vintagecheers",,2023-06-23 18:45:00,wineconnoisseur,instagram,#lifewelllived #seniorwine,28.0,55.0,uk,2023,6,23,18
+616,620,"participated in a community art class, unleashing creativity in the golden years. art has no age limit. #artclass #seniorartistry",,2023-06-24 16:15:00,artisticsenior,twitter,#creativityatanyage #seniorcreativity,22.0,45.0,canada,2023,6,24,16
+617,621,"embarking on a journey of writing a memoir, documenting a lifetime of experiences. every story matters. #memoirwriting #seniorstories",,2023-06-25 20:30:00,memoiristsenior,facebook,#lifetimeexperiences #seniormemoir,35.0,70.0,usa,2023,6,25,20
+618,622,"attended a lecture on history, always fascinated by the lessons from the past. learning is a lifelong adventure. #historylecture #seniorlearning",,2023-06-26 14:00:00,historyenthusiast,instagram,#lifetimeadventure #seniorcuriosity,30.0,60.0,uk,2023,6,26,14
+619,623,"rediscovered the joy of cooking traditional family recipes. the kitchen, a place of cherished memories. #familyrecipes #seniorcooking",,2023-06-27 17:45:00,familychefsenior,twitter,#kitchenmemories #seniorculinary,20.0,40.0,usa,2023,6,27,17
+620,624,"joined a nature photography club, capturing the beauty of the great outdoors. every click is a connection to nature. #naturephotography #seniorphotographer",,2023-06-28 22:15:00,naturephotographysenior,facebook,#outdoorbeauty #seniorclicks,18.0,35.0,uk,2023,6,28,22
+621,625,"attended a jazz concert and swayed to the rhythm of timeless tunes. music, a constant companion in the golden years. #jazzconcert #seniormusic",,2023-06-29 16:30:00,jazzmusiclover,instagram,#timelesstunes #seniorjazz,25.0,50.0,usa,2023,6,29,16
+622,626,"joined a writing group, penning down thoughts and reflections. writing, a journey into the depths of the soul. #writinggroup #seniorwriter",,2023-06-30 19:30:00,seniorwordsmith,twitter,#soulfulwriting #seniorreflections,28.0,55.0,uk,2023,6,30,19
+623,627,"embarked on a solo travel adventure, discovering the beauty of new places at my own pace. #solotravel #seniorexplorer",,2023-07-01 14:00:00,soloadventurer,instagram,#discovernewplaces #seniortravel,30.0,60.0,usa,2023,7,1,14
+624,628,"attended a vintage car show, reminiscing about the classics that once ruled the roads. nostalgia in every rev. #vintagecars #classicrides",,2023-07-02 18:30:00,carenthusiastsenior,facebook,#roadtripdownmemorylane #seniorcars,22.0,45.0,uk,2023,7,2,18
+625,629,"started a community garden, growing not just plants but friendships too. green thumbs unite! #communitygarden #seniorgardener",,2023-07-03 12:45:00,greenthumbsenior,twitter,#gardenfriends #seniorgreenthumb,28.0,55.0,canada,2023,7,3,12
+626,630,"hosted a family dinner, where laughter echoed louder than the clinking of utensils. family, the heart of happiness. #familydinner #seniorhost",,2023-07-04 17:00:00,familyhostsenior,instagram,#heartwarmingmoments #seniorfamily,35.0,70.0,usa,2023,7,4,17
+627,631,"enrolled in a dance class for seniors, moving to the rhythm of life. age is just a number on the dance floor. #danceclass #seniordancer",,2023-07-05 20:15:00,danceenthusiastsenior,twitter,#dancelife #seniormoves,18.0,35.0,uk,2023,7,5,20
+628,632,"visited an art gallery, appreciating the brushstrokes that tell tales of creativity. art, an eternal companion. #artgallery #seniorartlover",,2023-07-06 14:30:00,artgalleryvisitor,facebook,#creativeexpressions #seniorart,25.0,50.0,usa,2023,7,6,14
+629,633,"started a book club for seniors, where discussions are as lively as the characters in the novels. #bookclub #seniorreaders",,2023-07-07 19:45:00,seniorbookclub,instagram,#bookishtalks #seniorbookworms,22.0,45.0,uk,2023,7,7,19
+630,634,"hosted a picnic in the park, basking in the warmth of friendship and sunshine. simple joys, timeless memories. #parkpicnic #seniorjoy",,2023-07-08 16:00:00,seniorpicnichost,twitter,#friendshipsunshine #seniormemories,30.0,60.0,canada,2023,7,8,16
+631,635,"participated in a local theater production, proving that the stage belongs to every age. #theaterproduction #senioractor",,2023-07-09 22:30:00,senioractor,facebook,#stagepassion #seniortheater,20.0,40.0,usa,2023,7,9,22
+632,636,"embarked on a hiking adventure, conquering trails and relishing the beauty of nature. age is just a number on the mountaintop. #hikingadventure #seniorhiker",,2023-07-10 14:20:00,seniorhikerexplorer,instagram,#naturetrailblazer #seniorexplorer,28.0,55.0,uk,2023,7,10,14
+633,637,hosted a photography exhibition featuring snapshots of a life well-lived. every photo has a story to tell. #photographyexhibition #seniorphotographer,,2023-07-11 18:45:00,seniorphotographerexhibitor,twitter,#lifeinpictures #seniorexhibition,22.0,45.0,canada,2023,7,11,18
+634,638,"joined a seniors' cycling club, feeling the wind in my hair and the freedom of the open road. #cyclingclub #seniorcyclist",,2023-07-12 13:45:00,seniorcyclingenthusiast,facebook,#openroadadventures #seniorcycling,25.0,50.0,usa,2023,7,12,13
+635,639,"attended a wine tasting event, savoring the richness of flavors that age like fine wine. cheers to the golden years! #winetasting #seniorwinelover",,2023-07-13 20:00:00,seniorwineconnoisseur,instagram,#agedtoperfection #seniorcheers,35.0,70.0,uk,2023,7,13,20
+636,640,"started learning ballroom dancing, gliding gracefully across the dance floor. ageless elegance in every step. #ballroomdancing #seniordancer",,2023-07-14 16:15:00,seniorballroomdancer,twitter,#gracefulmoves #seniordance,20.0,40.0,usa,2023,7,14,16
+637,641,"organized a community painting event, turning blank canvases into a masterpiece of shared creativity. #paintingevent #seniorartist",,2023-07-15 19:30:00,seniorpaintingorganizer,facebook,#communityart #seniorcreativity,28.0,55.0,canada,2023,7,15,19
+638,642,"hosted a 'memory lane' evening with old friends, reminiscing about the adventures that shaped our lives. #memorylane #seniorreminiscing",,2023-07-16 14:00:00,seniormemorieshost,instagram,#friendshipadventures #seniornostalgia,30.0,60.0,usa,2023,7,16,14
+639,643,"joined a seniors' astronomy club, stargazing and finding wonder in the vastness of the cosmos. #astronomyclub #seniorstargazer",,2023-07-17 22:15:00,seniorstargazer,twitter,#celestialwonders #seniorastronomy,18.0,35.0,uk,2023,7,17,22
+640,644,"attended a local jazz festival, tapping toes to the tunes that have stood the test of time. music, a lifelong love affair. #jazzfestival #seniormusiclover",,2023-07-18 16:30:00,seniorjazzfestivalgoer,facebook,#timelesstunes #seniorjazz,25.0,50.0,usa,2023,7,18,16
+641,645,"started a blog sharing the wisdom gained through the years, proving that every day is a chance to learn and grow. #seniorwisdom #blog",,2023-07-19 19:45:00,wisdombloggersenior,instagram,#lifelessons #seniorblog,22.0,45.0,uk,2023,7,19,19
+642,646,"participated in a charity run, proving that age is no barrier to supporting meaningful causes. #charityrun #seniorrunner",,2023-07-20 17:00:00,seniorcharityrunner,twitter,#runforacause #seniorsupport,30.0,60.0,canada,2023,7,20,17
+643,647,"survived a challenging physics exam. equations, you won't defeat me!",,2023-08-01 13:30:00,physicswhizhighschool,instagram,#physicssurvivor #highschooladventures,20.0,40.0,usa,2023,8,1,13
+644,648,exploring the world of coding. debugging is an adventure on its own! #codingjourney #highschoolcoder,,2023-08-02 14:45:00,codeexplorerhighschool,twitter,#codingadventure #highschoolcoderlife,25.0,50.0,uk,2023,8,2,14
+645,649,"joined the school debate team. words are my weapons, and i'm ready for battle!",,2023-08-03 12:15:00,debatewarriorhighschool,facebook,#debatewarrior #highschooldebater,18.0,35.0,canada,2023,8,3,12
+646,650,"started a photography club at school. capturing moments, one snapshot at a time!",,2023-08-04 16:30:00,photoclubhighschool,instagram,#photographyclub #highschoolphotographer,22.0,45.0,usa,2023,8,4,16
+647,651,"daydreaming about the upcoming prom. the dress, the dance – it's a fairytale in the making!",,2023-08-05 19:45:00,promdreamerhighschool,twitter,#promdreams #highschoolfairytale,30.0,60.0,canada,2023,8,5,19
+648,652,convinced the teacher to have class outdoors. learning equations with a side of fresh air!,,2023-08-06 14:00:00,outdoorclasshighschool,facebook,#outdoorclassroom #highschoolexplorer,28.0,55.0,usa,2023,8,6,14
+649,653,"accidentally spilled paint in art class. abstract art, right? #artclassadventures #highschoolartist",,2023-08-07 19:45:00,paintspillhighschool,instagram,#artisticmishaps #highschoolart,22.0,45.0,uk,2023,8,7,19
+650,654,trying to master the perfect kickflip on my skateboard. skating into the weekend like a pro!,,2023-08-08 16:00:00,skateprohighschool,twitter,#skaterlife #highschoolskater,30.0,60.0,canada,2023,8,8,16
+651,655,bonding with friends over the latest k-pop sensation. fangirling at its finest!,,2023-08-09 22:30:00,kpopfangirlhighschool,facebook,#kpopfangirl #highschoolmusic,20.0,40.0,usa,2023,8,9,22
+652,656,spent hours perfecting a chemistry experiment. mixing potions like a wizard!,,2023-08-10 14:20:00,chemistrywizardhighschool,instagram,#chemistrywizard #highschoolscientist,28.0,55.0,uk,2023,8,10,14
+653,657,successfully organized a surprise birthday party for a friend. party planning expert mode: achieved!,,2023-08-11 18:45:00,birthdaypartyplannerhighschool,twitter,#birthdayparty #highschoolcelebration,22.0,45.0,canada,2023,8,11,18
+654,658,"joined the drama club to unleash my inner actor. lights, camera, action!",,2023-08-12 13:45:00,dramaclubstarhighschool,facebook,#dramaclubstar #highschoolactor,25.0,50.0,usa,2023,8,12,13
+655,659,got my hands on the latest fantasy novel. diving into realms of magic and adventure!,,2023-08-13 20:00:00,fantasybooknerdhighschool,instagram,#fantasybooknerd #highschoolreader,35.0,70.0,uk,2023,8,13,20
+656,660,mastering the art of the perfect doodle during boring classes. doodles: a+!,,2023-08-14 16:15:00,doodlemasterhighschool,twitter,#doodlemaster #highschoolart,20.0,40.0,usa,2023,8,14,16
+657,661,attempting to break the school record for the longest handstand. wish me luck!,,2023-08-15 19:30:00,handstandchallengehighschool,facebook,#handstandchallenge #highschoolathlete,28.0,55.0,canada,2023,8,15,19
+658,662,sneaking snacks into class like a pro. the art of snack-smuggling is a sacred skill!,,2023-08-16 14:00:00,snacksmugglerhighschool,instagram,#snacksmuggler #highschoolsnacks,30.0,60.0,usa,2023,8,16,14
+659,663,hosting a sleepover with friends this weekend. preparing for a night of laughter and memories!,,2023-08-17 22:15:00,sleepoverhosthighschool,twitter,#sleepoverfun #highschoolmemories,18.0,35.0,uk,2023,8,17,22
+660,664,"spent hours on a tiktok dance, only to realize i have two left feet. dance fail: unleashed!",,2023-08-18 16:30:00,tiktokfailhighschool,facebook,#dancefail #highschooltiktok,25.0,50.0,usa,2023,8,18,16
+661,665,accidentally liked my crush's old photo while stalking their profile. awkward level: maximum!,,2023-08-19 19:45:00,socialmediablunderhighschool,instagram,#socialmediablunder #highschoolawkward,22.0,45.0,uk,2023,8,19,19
+662,666,tried to impress my crush with a smooth conversation. ended up spilling my drink. smooth level: nonexistent!,,2023-08-20 17:00:00,crushfailhighschool,twitter,#crushfail #highschoolembarrassment,30.0,60.0,canada,2023,8,20,17
+663,667,mastered the art of creating paper airplanes during lecture. paper planes: soaring to new heights!,,2023-08-21 15:45:00,paperplaneexperthighschool,instagram,#paperplaneexpert #highschoolart,15.0,30.0,usa,2023,8,21,15
+664,668,trying to set a new trend by juggling textbooks between classes. academic juggling: a unique skill!,,2023-08-22 12:30:00,jugglingprohighschool,facebook,#textbookjuggling #highschoolskills,22.0,40.0,canada,2023,8,22,12
+665,669,hiding a snack stash in my backpack for emergency cravings. snack ninja mode: activated!,,2023-08-23 16:45:00,snackninjahighschool,twitter,#snackninja #highschoolsnacks,28.0,55.0,usa,2023,8,23,16
+666,670,planning a surprise scavenger hunt for friends. anticipating the thrill and excitement!,,2023-08-24 18:20:00,scavengerhuntmasterhighschool,instagram,#surpriseadventure #highschoolfun,20.0,38.0,uk,2023,8,24,18
+667,671,danced in the rain to celebrate the end of exams. rain dance: unexpectedly refreshing!,,2023-08-25 14:15:00,raindancecelebrationhighschool,facebook,#raindance #highschooljoy,25.0,50.0,canada,2023,8,25,14
+668,672,accidentally sent a text meant for a friend to the class group chat. texting fail: oops moment!,,2023-08-26 17:30:00,groupchatblunderhighschool,twitter,#textingfail #highschoolawkward,18.0,35.0,usa,2023,8,26,17
+669,673,tried a magic trick to impress classmates. magic fail: where did that rabbit go?,,2023-08-27 20:45:00,magicfailhighschool,instagram,#magicfail #highschoolmagic,22.0,45.0,uk,2023,8,27,20
+670,674,perfecting the art of creating origami during a dull lecture. origami mastery: a+!,,2023-08-28 16:00:00,origamiprohighschool,twitter,#origamimaster #highschoolart,18.0,36.0,usa,2023,8,28,16
+671,675,attempting to set a new record for the most consecutive hacky sack kicks. hacky sack skills: unleashed!,,2023-08-29 13:45:00,hackysackchampionhighschool,instagram,#hackysackchallenge #highschoolathlete,26.0,48.0,canada,2023,8,29,13
+672,676,creating a secret handshake with friends. friendship level: expert!,,2023-08-30 17:30:00,secrethandshakehighschool,facebook,#friendshipgoals #highschoolmemories,20.0,40.0,usa,2023,8,30,17
+673,677,embarking on a mission to find the best burger joint in town. burger connoisseur: reporting for duty!,,2023-08-31 20:15:00,burgerquesthighschool,twitter,#burgerquest #highschoolfoodie,24.0,42.0,uk,2023,8,31,20
+674,678,practicing a stand-up comedy routine for the upcoming talent show. comedy gig: in the making!,,2023-09-01 14:45:00,comedygeniushighschool,instagram,#standupcomedy #highschooltalent,21.0,39.0,canada,2023,9,1,14
+675,679,accidentally sent a love letter to the wrong person. love note fail: maximum embarrassment!,,2023-09-02 18:30:00,loveletterblunderhighschool,facebook,#loveletterfail #highschoolawkward,17.0,33.0,usa,2023,9,2,18
+676,680,attempting to impress the teacher with an elaborate science experiment. science geek mode: activated!,,2023-09-03 22:00:00,scienceexperimentprohighschool,twitter,#sciencegeek #highschoolexperiments,23.0,44.0,uk,2023,9,3,22
+677,681,crafting intricate friendship bracelets for the whole squad. friendship level: expert weaver!,,2023-09-04 15:15:00,braceletcraftsmanhighschool,instagram,#friendshipbracelets #highschoolcrafts,19.0,37.0,usa,2023,9,4,15
+678,682,attempting to beat the record for the most consecutive cartwheels. cartwheel challenge: underway!,,2023-09-05 12:30:00,cartwheelmasterhighschool,twitter,#cartwheelchallenge #highschoolathlete,27.0,52.0,canada,2023,9,5,12
+679,683,organizing a movie marathon with friends. popcorn and cinematic adventures await!,,2023-09-06 16:45:00,moviemarathonhosthighschool,facebook,#movienight #highschoolmemories,22.0,43.0,uk,2023,9,6,16
+680,684,experimenting with a new hair color. a bold change for a bold semester!,,2023-09-07 18:20:00,haircolorexperimenthighschool,instagram,#hairexperiment #highschoolstyle,20.0,39.0,usa,2023,9,7,18
+681,685,building a time capsule to capture memories for the future. time-traveling emotions!,,2023-09-08 14:15:00,timecapsulecreatorhighschool,facebook,#timecapsule #highschoolnostalgia,26.0,48.0,canada,2023,9,8,14
+682,686,accidentally walked into the wrong classroom on the first day. classroom mix-up: awkward start!,,2023-09-09 17:30:00,classroomblunderhighschool,twitter,#firstdayoops #highschoolembarrassment,16.0,32.0,usa,2023,9,9,17
+683,687,trying out a new smoothie recipe for a healthy start to the week. smoothie enthusiast: level up!,,2023-09-10 20:45:00,smoothieconnoisseurhighschool,instagram,#healthyliving #highschoolwellness,23.0,42.0,uk,2023,9,10,20
+684,688,reflecting on the challenges of the school year. feeling a bit overwhelmed with assignments.,,2023-09-11 15:45:00,overwhelmedhighschoolstudent,twitter,#schoolchallenges #highschoolstruggles,15.0,28.0,usa,2023,9,11,15
+685,689,encountered some mean-spirited comments online. dealing with online hate is never easy.,,2023-09-12 12:30:00,dealingwithhatehighschool,instagram,#onlinehate #highschoolreality,18.0,36.0,canada,2023,9,12,12
+686,690,had a bad day at school. everything seems to be going wrong.,,2023-09-13 16:45:00,toughdayhighschool,facebook,#badday #highschoolblues,20.0,40.0,uk,2023,9,13,16
+687,691,feeling down after not making the sports team. disappointment lingers.,,2023-09-14 18:20:00,sportsteamrejectionhighschool,twitter,#disappointment #highschoolsports,17.0,34.0,usa,2023,9,14,18
+688,692,witnessed a heated argument in the cafeteria. unpleasant atmosphere at lunch.,,2023-09-15 14:15:00,cafeteriaconflicthighschool,instagram,#cafeteriadrama #highschooltension,21.0,41.0,canada,2023,9,15,14
+689,693,received a not-so-great grade on a major project. academic frustration setting in.,,2023-09-16 17:30:00,projectgradedisappointmenthighschool,facebook,#academicfrustration #highschoolstress,19.0,38.0,uk,2023,9,16,17
+690,694,dealing with a personal setback. sometimes life throws unexpected challenges.,,2023-09-17 20:45:00,personalsetbackhighschool,twitter,#lifechallenges #highschoolstruggles,22.0,44.0,usa,2023,9,17,20
+691,695,feeling lonely on a saturday night. sometimes solitude hits harder than expected.,,2023-09-18 22:00:00,lonelysaturdayhighschool,instagram,#lonelynights #highschoolemotions,16.0,31.0,canada,2023,9,18,22
+692,696,experiencing cyberbullying. hateful messages online are disheartening.,,2023-09-19 15:15:00,cyberbullyingvictimhighschool,facebook,#stopcyberbullying #highschoolreality,14.0,27.0,uk,2023,9,19,15
+693,697,caught in a torrential rainstorm without an umbrella. today's weather is just bad luck.,,2023-09-20 12:30:00,rainydayblueshighschool,twitter,#badluck #highschoolweather,18.0,35.0,usa,2023,9,20,12
+694,698,missing an important event due to unforeseen circumstances. a day filled with sadness.,,2023-09-21 16:45:00,missedopportunityhighschool,instagram,#missedchances #highschoolregret,20.0,39.0,canada,2023,9,21,16
+695,699,dealing with unfounded rumors circulating about personal life. rumors can be hurtful.,,2023-09-22 18:20:00,rumorvictimhighschool,facebook,#rumormills #highschooldrama,23.0,46.0,uk,2023,9,22,18
+696,700,got a flat tire on the way to an important meeting. talk about a series of bad events!,,2023-09-23 14:15:00,flattirewoeshighschool,twitter,#badluckday #highschoolstruggles,25.0,50.0,usa,2023,9,23,14
+697,701,feeling a sense of emptiness after a close friend moves away. farewells are always sad.,,2023-09-24 17:30:00,friendmovingawayhighschool,instagram,#sayinggoodbye #highschoolemotions,21.0,42.0,canada,2023,9,24,17
+698,702,facing rejection from a dream college. disheartened but determined to explore other paths.,,2023-09-25 20:45:00,collegerejectionhighschool,facebook,#collegedreams #highschooljourney,19.0,37.0,uk,2023,9,25,20
+699,703,encountering online toxicity during a gaming session. hateful comments can ruin the fun.,,2023-09-26 14:15:00,gamingtoxicityhighschool,twitter,#onlinegaming #highschoolgamer,16.0,32.0,usa,2023,9,26,14
+700,704,having a bad hair day and feeling self-conscious. bad hair days can affect confidence.,,2023-09-27 17:30:00,badhairdayblueshighschool,instagram,#badhairday #highschoolconfidence,18.0,36.0,canada,2023,9,27,17
+701,705,feeling a sense of despair after a major project failure. hard work didn't pay off this time.,,2023-09-28 22:00:00,projectfailuredespairhighschool,facebook,#projectstruggles #highschoolhardships,21.0,41.0,uk,2023,9,28,22
+702,706,experiencing hate comments for expressing personal opinions. online negativity prevails.,,2023-09-29 15:45:00,opinionshatehighschool,twitter,#onlineopinions #highschoolcriticism,24.0,48.0,usa,2023,9,29,15
+703,707,having a string of bad luck with constant technology malfunctions. tech troubles galore!,,2023-09-30 18:20:00,techmalfunctionwoeshighschool,instagram,#techissues #highschooltech,22.0,43.0,canada,2023,9,30,18
+704,708,missing out on a long-anticipated event due to unexpected circumstances. a day filled with sadness.,,2023-10-01 14:15:00,missedeventblueshighschool,facebook,#missedmoments #highschoolregret,20.0,39.0,uk,2023,10,1,14
+705,709,trying out a new study technique for upcoming exams. exploring different learning strategies.,,2023-10-02 16:45:00,studytechniqueexperimenthighschool,instagram,#studystrategies #highschoolexams,23.0,42.0,usa,2023,10,2,16
+706,710,organizing a community cleanup event for a cleaner neighborhood. promoting environmental awareness.,,2023-10-03 12:30:00,communitycleanuphighschool,twitter,#environmentalefforts #highschoolcommunity,26.0,50.0,canada,2023,10,3,12
+707,711,sharing favorite book recommendations with classmates. building a mini book club.,,2023-10-04 18:20:00,bookrecommendationshighschool,facebook,#bookclub #highschoolreads,19.0,38.0,uk,2023,10,4,18
+708,712,experimenting with a new recipe for a school bake sale. baking adventures in the kitchen.,,2023-10-05 14:15:00,bakesalerecipeexperimenthighschool,instagram,#bakingadventures #highschoolbakes,21.0,43.0,usa,2023,10,5,14
+709,713,collaborating on a school project with peers. teamwork makes the dream work.,,2023-10-06 17:30:00,schoolprojectcollaborationhighschool,twitter,#teamwork #highschoolprojects,18.0,36.0,canada,2023,10,6,17
+710,714,attending a school club meeting to explore new interests. dabbling in extracurricular activities.,,2023-10-07 20:45:00,extracurricularexplorationhighschool,instagram,#schoolclubs #highschoolinterests,22.0,45.0,uk,2023,10,7,20
+711,715,exploring a new part-time job opportunity for gaining work experience. career development in progress.,,2023-10-08 15:15:00,parttimejobexplorationhighschool,facebook,#careerdevelopment #highschooljobs,24.0,48.0,usa,2023,10,8,15
+712,716,attending a school assembly to stay informed about upcoming events and announcements. staying connected with school activities.,,2023-10-09 22:00:00,schoolassemblyparticipationhighschool,twitter,#schoolevents #highschoolconnectivity,20.0,40.0,canada,2023,10,9,22
+713,717,exploring a new hobby of photography during free time. capturing moments through a lens.,,2023-10-10 14:15:00,photographyhobbyhighschool,instagram,#photographyjourney #highschoolhobbies,25.0,49.0,uk,2023,10,10,14
+714,718,participating in a science fair to showcase a unique experiment. sharing knowledge with peers.,,2023-10-11 16:45:00,sciencefairparticipationhighschool,facebook,#sciencefair #highschoolscience,19.0,37.0,usa,2023,10,11,16
+715,719,attending a workshop on time management to enhance organizational skills. striving for efficiency.,,2023-10-12 18:20:00,timemanagementworkshophighschool,twitter,#efficiencygoals #highschoolskills,23.0,44.0,canada,2023,10,12,18
+716,720,volunteering at a local charity event to give back to the community. contributing to social causes.,,2023-10-13 12:30:00,charityeventvolunteerhighschool,instagram,#communityservice #highschoolvolunteer,20.0,39.0,uk,2023,10,13,12
+717,721,collaborating on a group project to promote teamwork and shared responsibilities. group effort in action.,,2023-10-14 17:30:00,groupprojectcollaborationhighschool,facebook,#teamspirit #highschoolprojects,18.0,35.0,usa,2023,10,14,17
+718,722,participating in a debate club to enhance critical thinking and communication skills. intellectual engagement in progress.,,2023-10-15 20:45:00,debateclubparticipationhighschool,twitter,#debateskills #highschoolintellect,22.0,43.0,canada,2023,10,15,20
+719,723,celebrating a friend's birthday with a surprise party. joyful moments and laughter all around!,,2023-10-16 15:45:00,birthdaysurprisehighschool,instagram,#surpriseparty #highschoolcelebration,27.0,52.0,uk,2023,10,16,15
+720,724,successfully completing a challenging coding project. excitement for overcoming coding hurdles!,,2023-10-17 12:30:00,codingsuccesshighschool,twitter,#codingtriumph #highschooltech,24.0,48.0,usa,2023,10,17,12
+721,725,attending a school talent show to support classmates. applauding the diverse talents on display!,,2023-10-18 16:45:00,talentshowsupporthighschool,facebook,#talentshow #highschoolentertainment,19.0,38.0,canada,2023,10,18,16
+722,726,"exploring a new hiking trail with friends over the weekend. nature, laughter, and good vibes!",,2023-10-19 18:20:00,weekendhikehighschool,instagram,#natureadventures #highschoolfriends,21.0,42.0,uk,2023,10,19,18
+723,727,winning a friendly sports competition against rival schools. victory celebrations in full swing!,,2023-10-20 14:15:00,sportsvictoryhighschool,twitter,#sportstriumph #highschoolathletics,26.0,50.0,usa,2023,10,20,14
+724,728,receiving a heartfelt letter from a pen pal in another country. connecting across the globe!,,2023-10-21 17:30:00,penpalconnectionhighschool,facebook,#globalfriendship #highschoolcorrespondence,23.0,45.0,canada,2023,10,21,17
+725,729,creating a beautiful mural with fellow art enthusiasts. the power of collaboration and creativity!,,2023-10-22 20:45:00,muralcreationhighschool,instagram,#artcollaboration #highschoolcreativity,22.0,43.0,uk,2023,10,22,20
+726,730,participating in a school-wide art exhibition. witnessing creativity and spreading positive vibes!,,2015-11-10 16:45:00,artexhibitionjoyhighschool,instagram,#artisticexpression #highschoolcreativity,23.0,44.0,usa,2015,11,10,16
+727,731,achieving a personal best in a track and field competition. the thrill of victory and self-improvement!,,2016-09-14 12:30:00,trackfieldsuccesshighschool,twitter,#athleticachievement #highschoolsports,26.0,51.0,canada,2016,9,14,12
+728,732,collaborating on a science project that received recognition at a regional fair. science triumphs and smiles!,,2017-08-18 18:20:00,scienceprojectsuccesshighschool,facebook,#sciencefairwinner #highschoolscience,20.0,39.0,uk,2017,8,18,18
+729,733,"attending a surprise birthday party organized by friends. surrounded by love, laughter, and good company!",,2018-06-22 14:15:00,birthdaypartyjoyhighschool,instagram,#surprisecelebration #highschoolfriendship,25.0,48.0,usa,2018,6,22,14
+730,734,successfully fundraising for a school charity initiative. the joy of giving back to the community!,,2019-04-05 17:30:00,charityfundraisingtriumphhighschool,twitter,#communitygiving #highschoolphilanthropy,22.0,42.0,canada,2019,4,5,17
+731,735,"participating in a multicultural festival, celebrating diversity with music, dance, and delicious food!",,2020-02-29 20:45:00,multiculturalfestivaljoyhighschool,facebook,#culturalcelebration #highschoolunity,21.0,43.0,uk,2020,2,29,20
+732,736,"organizing a virtual talent show during challenging times, bringing smiles to classmates' faces!",,2020-11-15 15:15:00,virtualtalentshowsuccesshighschool,instagram,#virtualentertainment #highschoolpositivity,24.0,47.0,usa,2020,11,15,15
